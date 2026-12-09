@@ -1,6 +1,32 @@
-<!doctype html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>SARASAS EKTRA SCHOOL | Share the Success</title><link rel="icon" href="https://www.ektra.ac.th/wp-content/uploads/2026/01/cropped-aw_EktraLogo_envelop-01-1.png"><style>body{margin:0;background:#f2f5fa;font:16px system-ui,sans-serif;color:#142e59;display:grid;place-items:center;padding:28px;min-height:85vh;box-sizing:border-box}.card{max-width:480px;background:white;padding:32px;border:1px solid #dbe2ed;border-radius:18px;text-align:center;box-shadow:0 8px 28px #142e5918;border-top:6px solid #efb823}img{width:192px;max-width:85%;height:72px;object-fit:contain}h1{margin:10px 0;font-size:24px}p{line-height:1.6}a{display:inline-block;padding:14px 24px;background:#efb823;color:#142e59;font-weight:700;border-radius:9px;text-decoration:none}small{color:#65748a;display:block;margin-top:18px}</style></head><body><div class="card"><img src="https://www.ektra.ac.th/wp-content/uploads/2026/01/cropped-aw_EktraLogo_envelop-01-1.png" alt="Sarasas Ektra School"><h1>Share the Success</h1><p>ระบบแนะนำนักเรียนใหม่<br>New Student Referral</p><p id="status">กำลังเข้าสู่ระบบ / Opening referral form…</p><a id="link" hidden>เปิดแบบฟอร์ม / Open form</a><small>SARASAS EKTRA SCHOOL</small></div><script>
-const PARENT_WEB_APP_URL = 'REPLACE_WITH_PUBLIC_APPS_SCRIPT_EXEC_URL';
-if(/^https:\/\/script\.google\.com\/macros\/s\/[\w-]+\/exec$/.test(PARENT_WEB_APP_URL)){
- const url=PARENT_WEB_APP_URL+'?mode=parent';const a=document.getElementById('link');a.href=url;a.hidden=false;window.location.replace(url);
-}else document.getElementById('status').textContent='ยังไม่ได้ตั้งค่าลิงก์ระบบ / Web app URL not configured';
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>SARASAS EKTRA SCHOOL | Share the Success</title>
+<link rel="icon" href="https://www.ektra.ac.th/wp-content/uploads/2026/03/logo.png">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;font:16px system-ui,sans-serif;color:#20314a;min-height:100vh}
+header{background:white;border-bottom:1px solid #dce3ed;box-shadow:0 3px 12px #142e5908;padding:14px 28px;display:flex;align-items:center;gap:16px}
+header img{width:142px;height:52px;object-fit:contain}.brand{border-left:1px solid #dce3ed;padding-left:16px;color:#102c50}.brand small{display:block;font-size:10px;letter-spacing:.08em;font-weight:800}.brand strong{font-size:17px}
+main{padding:28px;max-width:1600px;margin:auto}.hero{background:linear-gradient(125deg,#102c50,#214c76);border-radius:18px;color:#fff;padding:28px;box-shadow:0 9px 24px #142e5916}.hero small{color:#edc443;font-weight:800;letter-spacing:.12em}.hero h1{margin:8px 0;font-size:28px}.hero p{margin:0;color:#dbe5f1}
+.card{margin-top:20px;background:white;padding:24px;border:1px solid #dfe6ef;border-radius:15px;border-top:4px solid #e9bd38}.card h2{font-size:19px;margin:0 0 12px}.card p{line-height:1.7;margin:8px 0}.btn{display:inline-block;padding:12px 18px;background:#edc443;color:#102c50;font-weight:700;border-radius:9px;text-decoration:none;margin-top:12px;cursor:pointer}.btn[hidden]{display:none}.muted{font-size:13px;color:#64748b}.notice{background:#fff6d7;padding:14px;border-radius:9px;border:1px solid #eedba0}.spinner{display:inline-block;width:18px;height:18px;border:2px solid #cbd9e9;border-top-color:#2868a7;border-radius:50%;animation:spin 1s linear infinite;vertical-align:middle;margin-right:8px}@keyframes spin{to{transform:rotate(360deg)}}@media(max-width:600px){header{padding:12px}header img{width:105px;height:40px}main{padding:16px}.hero{padding:20px}.hero h1{font-size:23px}}
+</style>
+</head>
+<body><header><img src="https://www.ektra.ac.th/wp-content/uploads/2026/01/cropped-aw_EktraLogo_envelop-01-1.png" alt="Sarasas Ektra School"><div class="brand"><small>SARASAS EKTRA SCHOOL</small><strong>Share the Success</strong></div></header>
+<main><section class="hero"><small>SHARE THE SUCCESS</small><h1>แบ่งปันความสำเร็จไปด้วยกัน</h1><p>แนะนำนักเรียนใหม่ / New Student Referral</p></section>
+<section class="card"><h2><span class="spinner" id="spinner"></span>เปิดระบบแนะนำนักเรียน / Open referral form</h2><p id="status" role="status">กำลังเชื่อมต่อแบบฟอร์ม / Connecting…</p><a class="btn" id="link" hidden>เปิดแบบฟอร์ม / Open form</a><p class="muted">SARASAS EKTRA SCHOOL · Version 1.3</p></section></main>
+<script>
+// Replace ONLY the literal below with the public Parent deployment URL ending in /exec.
+const PARENT_WEB_APP_URL = 'https://script.google.com/macros/s/AKfycbwRhrgW6Q0VYrIP8hLwlM6UNRgkHm_-v5zpuE5Bhsy5KMBldNdzPz9UcFSXH8wUHsWS/exec';
+const status=document.getElementById('status'),a=document.getElementById('link');
+try{
+ const u=new URL(PARENT_WEB_APP_URL.trim());
+ if(u.protocol!=='https:'||u.hostname!=='script.google.com'||!/^\/(?:a\/macros\/[^/]+|macros)\/s\/[\w-]+\/exec$/.test(u.pathname)||u.username||u.password)throw Error('Invalid parent URL');
+ u.search='';u.hash='';u.searchParams.set('mode','parent');a.href=u.href;a.hidden=false;
+ status.textContent='กำลังเปิดแบบฟอร์มเดียวกับระบบโรงเรียน หากไม่เปิดอัตโนมัติ กรุณากดปุ่มด้านล่าง / Opening the school referral form. Click below if needed.';
+ window.location.replace(u.href);
+}catch(e){
+ document.getElementById('spinner').hidden=true;
+ status.className='notice';status.textContent='ผู้ดูแลยังไม่ได้ตั้งค่าลิงก์ระบบสำหรับผู้ปกครอง กรุณาติดต่อโรงเรียน / The public parent link is not configured. Please contact the school.';
+}
 </script></body></html>
