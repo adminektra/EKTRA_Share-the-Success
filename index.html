@@ -1,20 +1,505 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="th">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="referrer" content="no-referrer"><title>SARASAS EKTRA SCHOOL | Share the Success</title>
-<link rel="preconnect" href="https://script.google.com"><link rel="preconnect" href="https://script.googleusercontent.com"><link rel="icon" href="https://www.ektra.ac.th/wp-content/uploads/2026/03/logo.png">
-<link rel="stylesheet" href="styles.css?v=15">
-<script src="config.js?v=15" defer></script><script src="portal.js?v=15" defer></script>
+<meta name="referrer" content="no-referrer">
+<title>SARASAS EKTRA SCHOOL | Share the Success</title>
+<link rel="icon" href="https://www.ektra.ac.th/wp-content/uploads/2026/03/logo.png">
+<link rel="preconnect" href="https://script.google.com">
+<script src="config.js?v=16"></script><script src="transport.js?v=16"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<style>
+:root{--navy:#142e59;--gold:#efb823;--bg:#f2f5fa;--line:#dce3ed}
+*{box-sizing:border-box}body{font-family:Sarabun,sans-serif;margin:0;background:var(--bg);color:#20314a;min-height:100vh}button,input,select,textarea{font:inherit}button,a{touch-action:manipulation}button:disabled{opacity:.5;cursor:not-allowed}button:focus-visible,a:focus-visible{outline:3px solid #d6a127;outline-offset:2px}header{background:var(--navy);color:white;border-bottom:5px solid var(--gold)}.shell{max-width:1440px;margin:auto;padding:0 22px}.brand{display:flex;align-items:center;gap:12px}.brand img{width:54px;height:54px;background:white;border-radius:50%;padding:5px;object-fit:contain}.brand small{letter-spacing:.12em;font-weight:700;color:#ebc849;text-transform:uppercase}.brand h1{font-size:20px;font-weight:800;line-height:1.3}.head{display:flex;align-items:center;justify-content:space-between;padding:16px 0;gap:12px;flex-wrap:wrap}.lang{border:1px solid #ffffff60;border-radius:8px;padding:7px 12px;font-weight:700}.lang:hover{background:#ffffff20}.nav{display:flex;gap:5px;overflow-x:auto;padding:8px 0}.nav button{white-space:nowrap;background:transparent;color:#e4eaf4;padding:11px 12px;font-weight:700;border-radius:7px}.nav button.active{background:#fff;color:var(--navy)}.nav button:hover{background:#304b73}.nav button.active:hover{background:white}
+main{padding:24px 0 32px;min-height:72vh}.hero{background:linear-gradient(110deg,#142e59,#224679);border-radius:17px;color:white;padding:26px;margin-bottom:22px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-50px;top:-80px;width:230px;height:230px;border:32px solid #efb82338;border-radius:50%;pointer-events:none}.hero h2{font-size:28px;font-weight:800;position:relative;z-index:1}.hero p{color:#dbe5f1;max-width:700px;position:relative;z-index:1}.eyebrow{color:#f3c853;font-size:12px;font-weight:700;letter-spacing:.12em}.card{background:#fff;border:1px solid var(--line);border-radius:14px;box-shadow:0 3px 12px #263e6310;padding:20px;margin-bottom:16px}.card h3{font-size:19px;font-weight:800;margin-bottom:12px;color:var(--navy)}.label{font-size:13px;color:#536783;font-weight:700;display:block;margin-bottom:5px}.field{min-width:0;display:block;text-align:left}.field input:not([type=checkbox]),.field select,.field textarea{width:100%;border:1px solid #bfcbdc;border-radius:8px;padding:10px 12px;background:white;color:#20314a;outline:none;min-height:43px}.field input:focus,.field select:focus,.field textarea:focus{border-color:#5277ae;box-shadow:0 0 0 3px #dbe8fb}.field textarea{min-height:80px;resize:vertical}.field small{color:#64748b;display:block;margin-top:5px}.grid2,.grid3,.grid4{display:grid;gap:13px;grid-template-columns:repeat(2,minmax(0,1fr))}.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid4{grid-template-columns:repeat(4,minmax(0,1fr))}.btn{background:var(--navy);color:white;border-radius:9px;padding:10px 15px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;gap:6px;min-height:42px;box-shadow:0 2px 5px #142e5920;text-decoration:none}.btn:hover{filter:brightness(1.12)}.btn.gold{background:var(--gold);color:#142e59}.btn.light{background:#edf2f8;color:#142e59;box-shadow:none}.btn.danger{background:#fbe6e7;color:#9a2329;box-shadow:none}.btn.sm{padding:6px 10px;min-height:33px;font-size:13px}.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px}.tbl{border-collapse:collapse;width:100%;text-align:left;font-size:14px;min-width:650px}.tbl th{padding:11px 12px;background:#eaf0f8;color:#233c62;font-size:13px;white-space:nowrap}.tbl td{padding:11px 12px;vertical-align:top;border-bottom:1px solid #edf0f5;max-width:260px;overflow-wrap:anywhere}.tbl tr:last-child td{border-bottom:none}.tbl tbody tr:hover{background:#f8fafc}.pill{display:inline-block;background:#e9eef5;color:#39526e;border-radius:20px;padding:4px 10px;font-size:12px;font-weight:700;white-space:nowrap}.pill.green{background:#e1f6e9;color:#177141}.pill.red{background:#fbe7e7;color:#9a2932}.pill.yellow{background:#fff2c8;color:#7c560a}.metric{background:white;border:1px solid var(--line);border-radius:12px;padding:17px;box-shadow:0 2px 8px #142e5910}.metric .value{font-size:32px;font-weight:800;color:var(--navy);line-height:1.3}.progress{height:7px;border-radius:6px;background:#e6ebf2;overflow:hidden;margin-top:12px}.progress span{display:block;height:100%;background:#e6ad1e}.muted{color:#64748b;font-size:13px}.notice{background:#fff6d7;color:#624710;border:1px solid #f2d883;padding:13px;border-radius:10px;margin-bottom:14px}.kv{background:#f5f7fb;border-radius:10px;padding:11px 13px;min-width:0;overflow-wrap:anywhere}.kv strong{display:block;color:#172d4f;font-size:16px}.check{display:flex;gap:8px;align-items:flex-start;padding:10px 0;text-align:left;font-size:14px}.check input{margin-top:4px;accent-color:#142e59;width:17px;height:17px;flex:none}.steps{display:flex;gap:6px;margin:0 0 18px;align-items:center}.step{font-size:13px;background:#e2e9f2;color:#435a75;border-radius:20px;padding:8px 14px;font-weight:700}.step.on{background:var(--navy);color:white}.parent-width{max-width:900px;margin:auto}.swal2-popup{font-family:Sarabun,sans-serif!important}.swal2-html-container{text-align:left!important}.swal2-actions{gap:5px}.search{border:1px solid #c3cddd;border-radius:8px;padding:10px 12px;min-width:170px;flex:1}.empty{text-align:center;color:#62738a;padding:28px}footer{text-align:center;padding:18px;color:#64748b;font-size:13px;border-top:1px solid var(--line)}.dot{width:8px;height:8px;background:#73d5a1;border-radius:50%;display:inline-block;margin-right:5px}.pagination{margin-top:13px;justify-content:flex-end}.nowrap{white-space:nowrap}.subline{margin-top:3px;color:#64748b;font-size:12px}.badgebox{font-size:12px;border:1px solid #ffffff50;border-radius:8px;padding:7px 10px}.details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:15px}.swal2-confirm{background:#142e59!important}.swal2-cancel{background:#64748b!important}@media(max-width:700px){.shell{padding:0 13px}.head{padding:12px 0}.brand img{width:43px;height:43px}.brand h1{font-size:16px}.brand small{font-size:10px}.grid4,.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{padding:20px}.hero h2{font-size:23px}.card{padding:14px}.steps{flex-wrap:wrap}.tbl{min-width:700px}}@media(max-width:420px){.grid2,.grid3,.grid4,.details{grid-template-columns:1fr}.btn{font-size:14px}.brand h1{font-size:15px}.metric .value{font-size:28px}}
+
+/* Version 1.1 — local-first interface; CDN failures must never prevent login. */
+:root{--navy:#102c50;--gold:#e9bd38;--bg:#f4f6fa;--line:#dfe6ef;--slate:#506481;--side-width:252px}
+body{color:#1d3150;line-height:1.55}button{cursor:pointer;border:0}h1,h2,h3,p{margin:0}button[hidden],aside[hidden],div[hidden],span[hidden]{display:none!important}
+.mt-2{margin-top:8px}.mt-3{margin-top:12px}.mt-4{margin-top:16px}.mb-3{margin-bottom:12px}.mb-4{margin-bottom:16px}
+header{position:sticky;top:0;z-index:40;background:#fff;color:var(--navy);border-bottom:1px solid var(--line);box-shadow:0 2px 10px #142e5909}
+.header-inner{max-width:1600px;margin:auto;padding:0 28px}.head{min-height:80px;padding:10px 0;flex-wrap:nowrap}.brand{gap:16px;min-width:0}.brand img{width:142px;height:52px;max-width:40vw;object-fit:contain;border-radius:0;background:none;padding:0}.brand .brandcopy{padding-left:16px;border-left:1px solid var(--line)}.brand small{font-size:10px;color:#687a91;letter-spacing:.1em}.brand h1{font-size:17px;font-weight:800;white-space:nowrap}.lang{background:#f1f5f9;color:var(--navy);border:1px solid var(--line);border-radius:10px;font-size:13px;height:40px}.lang:hover{background:#e0e9f4}.badgebox{background:#f3f6fb;border-color:var(--line);color:var(--navy);max-width:260px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.dot{background:#24a36a}.icon-btn{display:grid;place-items:center;width:43px;height:43px;flex:none;background:#f2f5fa;color:var(--navy);border:1px solid var(--line);border-radius:10px}.icon-btn:hover{background:#e1e9f4}.ico{width:20px;height:20px;flex:none;display:block;stroke:currentColor;fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.app-frame{display:flex;align-items:flex-start;max-width:1600px;margin:auto;min-height:calc(100vh - 80px)}.sidebar{width:var(--side-width);flex:0 0 var(--side-width);align-self:stretch;background:#112e51;color:#e3ebf6;min-height:calc(100vh - 80px);padding:20px 14px;border-right:1px solid #142e59}
+.sidebar-inner{position:sticky;top:100px}.sidebar-top{display:flex;align-items:center;justify-content:space-between;gap:6px;padding:2px 10px 15px}.sidebar-title{font-size:11px;font-weight:800;color:#9eb3cc;letter-spacing:.16em;text-transform:uppercase}.sidebar .icon-btn{background:#ffffff14;color:#fff;border-color:#ffffff24;height:34px;width:34px}.sidebar .icon-btn:hover{background:#ffffff28}.nav{display:flex;flex-direction:column;gap:5px;overflow:visible;padding:0}.nav button{display:flex;align-items:center;gap:11px;text-align:left;white-space:normal;min-height:48px;line-height:1.35;padding:11px 13px;color:#d6e2f1;font-size:14px;font-weight:600;border-radius:10px;position:relative;width:100%}.nav button:hover{background:#ffffff11}.nav button.active,.nav button.active:hover{color:#fff;background:#294e79;box-shadow:inset 3px 0 var(--gold)}.nav button.active .ico{color:#f1c744}.sidebar-foot{margin:25px 10px 0;padding-top:17px;border-top:1px solid #ffffff1c;color:#a5bbd3;font-size:12px}.sidebar-foot strong{color:#fff;display:block;margin-bottom:2px}.overlay{display:none}.app-content{min-width:0;flex:1;display:flex;flex-direction:column;min-height:calc(100vh - 80px)}main{padding:28px 0 24px;min-height:0;flex:1}.shell{padding:0 28px;max-width:1500px}.breadcrumb{font-size:12px;color:#65758a;margin:0 auto 12px;max-width:1500px;padding:0 28px}.breadcrumb b{color:var(--navy)}.sidebar-collapsed .sidebar{display:none}.parent-mode .app-frame,.auth-pending .app-frame{max-width:1130px}.parent-mode .app-content,.auth-pending .app-content{width:100%}.parent-mode .sidebar,.auth-pending .sidebar{display:none}.parent-mode .breadcrumb,.auth-pending .breadcrumb{display:none}.parent-mode .shell{max-width:960px}.parent-mode .hero{padding:29px 30px}.parent-mode .parent-width{max-width:900px}
+.hero{background:linear-gradient(125deg,#102c50 0%,#214c76 100%);padding:25px 28px;border-radius:18px;box-shadow:0 9px 24px #142e5916;min-height:126px}.hero:after{right:-50px;top:-90px;width:260px;height:260px;border:34px solid #eabf3d38}.hero h2{font-size:28px;font-weight:800;margin:7px 0 5px}.hero p{font-size:14px;line-height:1.65}.eyebrow{letter-spacing:.13em;font-size:11px}.card{padding:22px;border-radius:15px;box-shadow:0 4px 14px #21385208}.card h3{font-weight:800;line-height:1.45;font-size:18px}.card h3:before{content:'';display:inline-block;width:4px;height:17px;background:var(--gold);border-radius:3px;margin-right:9px;vertical-align:-2px}.field .label{color:#304761;font-size:13px}.field input:not([type=checkbox]),.field select,.field textarea{background:#fbfcfe;border-color:#d4deea;padding:11px 13px;min-height:46px;transition:border .15s,box-shadow .15s}.field input:focus,.field select:focus,.field textarea:focus{background:white;border-color:#3972ae;box-shadow:0 0 0 3px #3972ae15}.btn{border-radius:9px;min-height:42px;padding:11px 16px;box-shadow:none}.btn.gold{background:#edc443;color:#183451}.btn.light{border:1px solid #dbe4ee;background:#f2f6fa}.btn:hover{filter:brightness(.97)}.btn.sm{min-height:34px;padding:7px 11px;font-size:12px}.metric{border-radius:14px;padding:19px;position:relative;overflow:hidden;min-height:122px}.metric:before{content:'';position:absolute;top:0;left:0;width:100%;height:3px;background:#dce5f1}.metric:first-child:before{background:#e9bd38}.metric .value{font-size:35px;font-weight:800;margin-top:5px}.metric .label{font-size:13px;color:#5c708b}.progress{height:6px}.tbl th{background:#edf3f9;color:#45617f;letter-spacing:.025em;font-size:12px;padding:12px 14px}.tbl td{padding:13px 14px;font-size:13px}.tbl tbody tr:nth-child(even){background:#fbfcfe}.tbl tbody tr:hover{background:#f0f5fb}.notice{border-left:4px solid #d6aa2a;border-color:#ecd994;background:#fff9e7}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;margin:0 0 20px}.step{display:flex;align-items:center;gap:6px;border:1px solid #dce5f0;border-radius:11px;background:#fff;padding:12px 13px;color:#6b7e94;font-size:12px}.step.on{background:#102c50;color:white;border-color:#102c50;box-shadow:0 3px 9px #102c501a}.kv{border:1px solid #e8edf4;border-radius:11px;background:#f7f9fc}.parent-width>.card:first-of-type{padding:25px}.search{background:#fbfcfe;border-color:#d5deea}.pill{border-radius:6px}.footer-copy{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1500px;margin:auto;padding:0 28px;color:#71829a;font-size:12px}footer{padding:18px 0;background:#fff;border-color:var(--line);text-align:left}.boot-card{max-width:650px;margin:45px auto;padding:28px}.boot-title{display:flex;align-items:center;gap:13px;margin-bottom:12px}.boot-title h3:before{display:none}.spinner{width:24px;height:24px;border:3px solid #d4deeb;border-top-color:#1a527f;border-radius:50%;animation:spin 1s linear infinite;flex:none}@keyframes spin{to{transform:rotate(360deg)}}.boot-error{padding:12px 14px;border:1px solid #f3d6d9;border-left:4px solid #b94043;border-radius:10px;background:#fff4f5;color:#842b32;margin:14px 0;overflow-wrap:anywhere}.busy-bar{position:sticky;top:80px;z-index:45;background:#fff7dc;border-bottom:1px solid #ecd68c;color:#674c17;padding:9px 16px;display:flex;align-items:center;justify-content:center;gap:9px;font-size:13px;font-weight:700}.busy-bar .spinner{width:16px;height:16px;border-width:2px}.fallback-dialog{width:min(94vw,740px);border:1px solid #dce4ed;border-radius:18px;box-shadow:0 25px 60px #0e254c40;padding:22px;color:var(--navy);max-height:88vh;overflow:auto;background:#fff}.fallback-dialog::backdrop{background:#192f4c80}.fallback-dialog h2{font-size:20px;font-weight:800;margin-bottom:14px}.fallback-dialog .dialog-text{margin:10px 0;overflow-wrap:anywhere;white-space:pre-wrap}.fallback-dialog .actions{display:flex;justify-content:flex-end;gap:10px;margin-top:20px}.dialog-validation{color:#ae3036;background:#fbe9e9;padding:8px 10px;border-radius:7px;margin-top:10px}.chart-fallback{display:grid;gap:15px;padding:8px 0}.chart-fallback .chart-row{display:flex;justify-content:space-between;font-size:13px;gap:10px}.chart-track{height:8px;background:#e9eef4;border-radius:9px;margin-top:5px;overflow:hidden}.chart-track span{height:100%;display:block;background:#285a86;border-radius:9px}.dashboard-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dashboard-grid .tbl{min-width:0}
+@media(max-width:1050px){.header-inner{padding:0 16px}.shell,.breadcrumb,.footer-copy{padding-left:19px;padding-right:19px}.sidebar{width:228px;flex-basis:228px}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.dashboard-grid{grid-template-columns:1fr}.badgebox{max-width:170px}}
+@media(max-width:760px){.head{min-height:68px}.brand{gap:7px}.brand img{width:103px;height:38px}.brand .brandcopy{padding-left:8px}.brand small{display:none}.brand h1{font-size:14px}.header-inner{padding:0 12px}.icon-btn{width:36px;height:36px}.head>.row{gap:5px}.lang{padding:6px 9px;height:36px}.badgebox{display:none!important}.app-frame,.app-content{min-height:calc(100vh - 68px)}.sidebar{position:fixed;top:0;left:0;bottom:0;overflow:auto;width:min(290px,85vw);z-index:65;padding:18px 14px;min-height:0;box-shadow:0 10px 30px #102c5040}.sidebar-inner{position:static}.sidebar:not([hidden]){display:none}.sidebar-open .sidebar:not([hidden]){display:block}.sidebar-open .overlay{display:block;position:fixed;inset:0;background:#142e5966;z-index:60;border:0;width:100%;height:100%;border-radius:0}.shell,.breadcrumb,.footer-copy{padding-left:14px;padding-right:14px}main{padding-top:18px}.hero{padding:20px}.hero h2{font-size:23px}.card{padding:16px}.metric{padding:16px;min-height:108px}.metric .value{font-size:30px}.steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.step{padding:9px 8px;font-size:11px}.busy-bar{top:68px}.dashboard-grid .tbl{min-width:400px}}
+@media(max-width:420px){.brand img{width:81px;height:33px}.brand h1{font-size:12px}.brand .brandcopy{padding-left:6px}.parent-mode .brand img{width:110px}.parent-mode .hero{padding:21px}.grid2,.grid3,.grid4{grid-template-columns:1fr}.step{font-size:10px}.steps{gap:4px}.hero h2{font-size:21px}.footer-copy{justify-content:center}.footer-copy span:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}.spinner{animation:none}}
+
+/* v1.3 — aligned content, distinct section tones, accessible review. */
+.app-frame,.parent-mode .app-frame,.auth-pending .app-frame,.header-inner{max-width:none}
+.shell,.parent-mode .shell,.breadcrumb,.footer-copy{max-width:none;width:100%}
+.parent-width,.parent-mode .parent-width{max-width:none;width:100%;margin:0}
+.parent-width .card{border-radius:16px}
+.section-card{--section:#2664a0;--tint:#eff6ff;--edge:#bed6f2;background:var(--tint);border:1px solid var(--edge);border-top:4px solid var(--section);padding:22px}
+.section-card.student{--section:#2868a7;--tint:#eef6ff;--edge:#c9dff5}
+.section-card.referrer{--section:#167e77;--tint:#edf9f6;--edge:#bce5dc}
+.section-card.applicant{--section:#b58012;--tint:#fff9e8;--edge:#eedba0}
+.section-card.verify-card{--section:#2868a7;--tint:#f0f6fc;--edge:#c3d9ef}
+.section-card h3,.review-card h3{display:flex;align-items:center;gap:10px;margin-bottom:15px}
+.section-card h3:before,.review-card h3:before{display:none}
+.section-card .kv{background:#ffffffd9;border-color:var(--edge)}
+.section-icon{display:inline-flex;align-items:center;justify-content:center;background:var(--section);color:white;border-radius:10px;width:38px;height:38px;flex:none}
+.section-icon .ico{width:21px;height:21px}
+.section-card .field input:not([type=radio]):not([type=checkbox]),.section-card .field select{background:#fff}
+.field-hints{font-size:13px;line-height:1.65;color:#536783;padding-left:20px;margin:8px 0 0}
+.field-hints li{margin:3px 0}
+.relationship{grid-column:1/-1;margin:0;padding:0;border:0;min-width:0}
+.relation-options{display:flex;flex-wrap:wrap;gap:10px}
+.relation-option{display:flex;align-items:center;gap:9px;padding:12px 16px;border:1px solid #b4d4cc;border-radius:10px;background:#fff;cursor:pointer;min-width:116px;font-weight:700;flex:1}
+.relation-option input[type=radio]{appearance:none;width:20px;height:20px;min-height:20px;margin:0;padding:0;border:1.5px solid #769b92;border-radius:5px;display:grid;place-content:center;flex:none;cursor:pointer}
+.relation-option input[type=radio]:checked{background:#167e77;border-color:#167e77}
+.relation-option input[type=radio]:checked:after{content:'✓';color:white;line-height:1;font-weight:800}
+.relation-option:focus-within{outline:2px solid #167e77;outline-offset:2px}
+.relation-option:has(input:checked){background:#daf3e9;border-color:#167e77}
+.review-card{--section:#2868a7;border:1px solid #cfdfed;border-radius:12px;overflow:hidden;margin:12px 0;text-align:left;background:white}
+.review-card.referrer{--section:#167e77}.review-card.applicant{--section:#b58012}
+.review-card h3{background:var(--section);color:white;padding:11px 14px;font-size:15px;margin:0}
+.review-card h3 .ico{height:20px;width:20px;flex:none}
+.review-table{width:100%;border-collapse:collapse;font-size:14px;table-layout:fixed}
+.review-table th,.review-table td{text-align:left;vertical-align:top;padding:10px 13px;border-bottom:1px solid #e5ebf2;overflow-wrap:anywhere}
+.review-table th{width:39%;font-size:13px;font-weight:700;color:#516781;background:#f6f9fc}
+.review-table td{color:#20314a;font-weight:600;background:white}
+.review-table tr:last-child>*{border-bottom:0}
+.review-shell .swal2-html-container{margin:12px 18px!important}
+.metric{border-top:4px solid #d9b347}.metric:nth-child(3n+2){border-top-color:#3779b4}.metric:nth-child(3n){border-top-color:#2a9588}.metric:before{display:none}
+.metric-icon{width:33px;height:33px;background:#edf4fd;color:#2868a7;border-radius:9px;display:grid;place-items:center;margin-bottom:7px}.metric-icon .ico{width:20px;height:20px}
+@media(max-width:420px){.field-hints{grid-column:1!important}}
+@media(max-width:700px){.section-card{padding:14px}.relation-option{min-width:90px;padding:10px}.review-table th,.review-table td{padding:8px}.review-table th{width:40%}}
+
+</style>
 </head>
-<body>
-<section id="portal-shell">
-<header><img src="https://www.ektra.ac.th/wp-content/uploads/2026/01/cropped-aw_EktraLogo_envelop-01-1.png" alt="Sarasas Ektra School"><div class="brand"><small>SARASAS EKTRA SCHOOL</small><strong>Share the Success</strong></div></header>
-<main><section class="hero"><small>SHARE THE SUCCESS</small><h1>แบ่งปันความสำเร็จไปด้วยกัน</h1><p>แนะนำนักเรียนใหม่ / New Student Referral</p></section>
-<section class="card" aria-live="polite"><h2><span class="spinner" id="spinner"></span>เปิดแบบฟอร์ม / Opening referral form</h2><p id="status">กำลังเตรียมแบบฟอร์ม กรุณารอสักครู่… / Preparing the form…</p><button id="retry" type="button" hidden>ลองเชื่อมต่อใหม่ / Retry connection</button><p class="muted">ผู้ปกครองไม่ต้องเข้าสู่บัญชี Google · No Google sign-in required</p></section>
-<footer>SARASAS EKTRA SCHOOL · Version 1.5</footer></main>
-</section>
-<!-- The iframe contains the SAME parent form as the Apps Script project. No top-level redirect. -->
-<iframe id="form-frame" title="แบบฟอร์มแนะนำนักเรียนใหม่ / New student referral" referrerpolicy="no-referrer" aria-label="Share the Success parent form"></iframe>
-<noscript><p>กรุณาเปิด JavaScript / Enable JavaScript.</p></noscript>
-</body></html>
+<body class="auth-pending">
+<header><div class="header-inner"><div class="head"><div class="row" style="flex-wrap:nowrap;min-width:0"><button class="icon-btn" id="menuToggle" type="button" data-act="sidebar" aria-label="เปิดหรือซ่อนเมนู / Toggle menu" aria-expanded="false" aria-controls="sidebar" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="brand"><img decoding="async" src="https://www.ektra.ac.th/wp-content/uploads/2026/01/cropped-aw_EktraLogo_envelop-01-1.png" alt="Sarasas Ektra School"><div class="brandcopy"><small>Sarasas Ektra School</small><h1>Share the Success</h1></div></div></div><div class="row"><span id="identity" class="badgebox" hidden></span><button class="lang" type="button" data-act="lang">EN / ไทย</button></div></div></div></header>
+<div class="busy-bar" id="busyBar" role="status" aria-live="polite" hidden><span class="spinner" aria-hidden="true"></span><span id="busyText">กำลังดำเนินการ / Working...</span></div>
+<div class="app-frame">
+ <aside id="sidebar" class="sidebar" hidden><div class="sidebar-inner"><div class="sidebar-top"><span id="workspaceLabel" class="sidebar-title">WORKSPACE</span><button class="icon-btn" type="button" data-act="sidebarClose" title="ซ่อนเมนู / Hide menu" aria-label="ซ่อนเมนู"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6M19 6l-6 6 6 6"/></svg></button></div><nav id="nav" aria-label="Main navigation" class="nav"></nav><div class="sidebar-foot"><strong>Share the Success</strong>School workspace · v1.6</div></div></aside>
+ <button class="overlay" type="button" data-act="sidebarClose" aria-label="ปิดเมนู / Close menu" tabindex="-1"></button>
+ <div class="app-content"><main><div id="breadcrumb" class="breadcrumb"></div><div id="app" class="shell"><div class="card boot-card" id="initialLoading"><div class="boot-title"><span class="spinner" aria-hidden="true"></span><h3>กำลังเชื่อมต่อระบบ</h3></div><p class="muted">Connecting to Share the Success…</p><p class="muted mt-3">หากรอนานเกิน 45 วินาที โปรดลองเปิดใหม่ / If this takes over 45 seconds, reload the page.</p><a href="" class="btn light mt-3" target="_self">โหลดใหม่ / Reload</a></div></div></main>
+ <footer><div class="footer-copy"><span>SARASAS EKTRA SCHOOL · Share the Success</span><span>Version 1.6</span></div></footer></div>
+</div>
+<noscript><div class="card">กรุณาเปิด JavaScript เพื่อใช้งานระบบ / JavaScript is required.</div></noscript>
+<script>
+'use strict';
+const MODE="parent", APP_URL="", EMBED=false;
+const UI_VERSION='1.6';
+const UI_STARTED=Date.now();
+const $=s=>document.querySelector(s);
+let lang='th', user=null, rights={}, opts={}, config={}, menu=MODE==='parent'?'referral':'dashboard', records=[], vouchers=[], chart=null, verified=null, parentOpen=true, page=1, filter='', listMode='records', busyCount=0, lastError='', booting=false, bootReady=false, pageLoading=false;
+let parentState='idle', parentRequest=0, staffSettingsReady=false, staffSettingsPromise=null, navEpoch=0;
+const tr=(th,en)=>lang==='th'?th:en;
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const labels={
+ dashboard:['Dashboard','Dashboard'],referral:['แนะนำนักเรียน','Refer a student'],admission:['บันทึกผู้สมัครเรียนใหม่','Applications'],status:['บันทึกสถานะผู้สมัครเรียนใหม่','Enrolment & attendance'],voucher:['Tuition Gift Voucher','Tuition Gift Voucher'],users:['จัดการข้อมูลผู้ใช้งาน','Users'],settings:['ตั้งค่าระบบ','Settings'],logs:['Log Activity','Activity log']
+};
+const L=k=>tr(...(labels[k]||[k,k]));
+const can=(m,a)=>(rights[m]||'').includes(a);
+const display=(g,k)=>{let v=(opts[g]||[]).find(x=>x.key===k);return v?tr(v.th,v.en):k||'—'};
+const roleLabel=r=>r;
+const today=()=>(()=>{const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Bangkok',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());const g=k=>p.find(x=>x.type===k).value;return g('year')+'-'+g('month')+'-'+g('day');})();
+const button=(text,act,id='',cls='')=>'<button type="button" class="btn '+cls+'" data-act="'+esc(act)+'" data-id="'+esc(id)+'">'+esc(text)+'</button>';
+const kv=(label,value)=>'<div class="kv"><div class="label">'+esc(label)+'</div><strong>'+esc(value||'—')+'</strong></div>';
+const field=(label,name,value='',type='text',extra='',hint='')=>'<label class="field"><span class="label">'+esc(label)+'</span><input name="'+esc(name)+'" type="'+esc(type)+'" value="'+esc(value)+'" '+extra+'>'+ (hint?'<small>'+esc(hint)+'</small>':'')+'</label>';
+const area=(label,name,value='')=>'<label class="field"><span class="label">'+esc(label)+'</span><textarea name="'+esc(name)+'" maxlength="1000">'+esc(value)+'</textarea></label>';
+const select=(label,name,options,value='')=>'<label class="field"><span class="label">'+esc(label)+'</span><select name="'+esc(name)+'" required><option value="">'+esc(tr('เลือก...','Select...'))+'</option>'+options.map(o=>'<option value="'+esc(o.key)+'" '+(o.key===value?'selected':'')+'>'+esc(tr(o.th,o.en))+'</option>').join('')+'</select></label>';
+const check=(label,name,checked=false)=>'<label class="check"><input name="'+esc(name)+'" type="checkbox" '+(checked?'checked':'')+'><span>'+esc(label)+'</span></label>';
+const rels=[{key:'บิดา',th:'บิดา',en:'Father'},{key:'มารดา',th:'มารดา',en:'Mother'},{key:'อื่นๆ',th:'อื่นๆ',en:'Other'}];
+const opt=g=>opts[g]||[];
+const relationChoices=()=>'<fieldset class="relationship"><legend class="label">'+esc(tr('ผู้แนะนำ','Relationship'))+'</legend><div class="relation-options">'+rels.map(o=>'<label class="relation-option"><input type="radio" name="relation" value="'+esc(o.key)+'" required><span>'+esc(tr(o.th,o.en))+'</span></label>').join('')+'</div></fieldset>';
+const sectionHeading=(k,t)=>'<h3><span class="section-icon">'+icon(k)+'</span>'+esc(t)+'</h3>';
+const reviewCard=(kind,k,title,items)=>'<section class="review-card '+kind+'"><h3>'+icon(k)+esc(title)+'</h3><table class="review-table"><tbody>'+items.map(([label,value])=>'<tr><th scope="row">'+esc(label)+'</th><td>'+esc(value||'—')+'</td></tr>').join('')+'</tbody></table></section>';
+
+const pill=(s,g)=>'<span class="pill '+(/สมัครเรียนแล้ว|มอบตัวแล้ว|เข้าเรียนครบเทอม|^SENT$|^YES$/.test(s)?'green':/ยกเลิก|ลาออก|VOID|FAILED|UNCERTAIN/.test(s)?'red':'yellow')+'">'+esc(g?display(g,s):mailLabel(s))+'</span>';
+const mailLabel=s=>({YES:tr('เปิดใช้งาน','Active'),NO:tr('ไม่ใช้งาน','Inactive'),SENT:tr('ส่งแล้ว','Sent'),PENDING:tr('รอส่ง','Pending'),QUEUED:tr('รอส่งอัตโนมัติ','Queued'),FAILED:tr('ส่งไม่สำเร็จ','Failed'),TEST:tr('ทดสอบ','Test'),VOID:tr('ยกเลิก','Void'),MAIL_UNCERTAIN:tr('ตรวจสอบการส่ง','Mail uncertain'),GEN_FAILED:tr('สร้างไฟล์ไม่สำเร็จ','PDF failed'),PROCESSING:tr('กำลังสร้าง','Processing'),SENDING:tr('กำลังส่ง','Sending')})[s]||s||'—';
+// Native modal fallback makes all workflows usable even if a CDN is denied or slow.
+let nativeDialog=null;
+const Dialog={
+ fire(o){
+  if(window.Swal && typeof window.Swal.fire==='function')return window.Swal.fire(o);
+  return new Promise(resolve=>{
+   const d=document.createElement('dialog');d.className='fallback-dialog';d.setAttribute('aria-modal','true');d.setAttribute('aria-label',o.title||tr('ข้อความจากระบบ','System message'));
+   d.innerHTML='<h2>'+esc(o.title||tr('ข้อความจากระบบ','System message'))+'</h2><div class="dialog-text">'+(o.html||esc(o.text||''))+'</div><div class="dialog-validation" hidden></div><div class="actions">'+(o.showCancelButton?'<button type="button" class="btn light" data-cancel>'+esc(o.cancelButtonText||tr('ยกเลิก','Cancel'))+'</button>':'')+'<button type="button" class="btn" data-confirm>'+esc(o.confirmButtonText||tr('ตกลง','OK'))+'</button></div>';
+   const focusBefore=document.activeElement;let closed=false;
+   const finish=result=>{if(closed)return;closed=true;nativeDialog=null;try{d.close();}catch(e){}d.remove();if(focusBefore&&focusBefore.isConnected)focusBefore.focus();resolve(result);};
+   nativeDialog=d;document.body.appendChild(d);
+   d.querySelector('[data-confirm]').addEventListener('click',()=>{try{const val=o.preConfirm?o.preConfirm():true;if(val===false)return;finish({isConfirmed:true,value:val});}catch(e){Dialog.showValidationMessage(e.message||String(e));}});
+   const cancel=d.querySelector('[data-cancel]');if(cancel)cancel.addEventListener('click',()=>finish({isConfirmed:false}));
+   d.addEventListener('cancel',e=>{e.preventDefault();finish({isConfirmed:false});});
+   d.addEventListener('submit',e=>e.preventDefault());
+   if(typeof d.showModal==='function')d.showModal();else{d.setAttribute('open','');d.style.position='fixed';d.style.top='8vh';d.style.zIndex='1000';}
+   if(o.didOpen)o.didOpen();
+  });
+ },
+ showValidationMessage(msg){if(nativeDialog){const el=nativeDialog.querySelector('.dialog-validation');el.hidden=false;el.textContent=msg;}else if(window.Swal?.showValidationMessage)window.Swal.showValidationMessage(msg);}
+};
+function bridge(){return window.google?.script?.run;}
+async function waitBridge(){
+ const until=Date.now()+8000;
+ while(!bridge()&&Date.now()<until)await new Promise(r=>setTimeout(r,120));
+ if(!bridge())throw Error(tr('ไม่พบการเชื่อมต่อ Apps Script กรุณาเปิดจากลิงก์ Web App ที่ลงท้าย /exec','Apps Script bridge unavailable. Open the deployed /exec URL.'));
+}
+async function call(action,data={}){
+ const started=Date.now();
+ if(MODE==='parent'&&window.STS_PARENT_TRANSPORT){return window.STS_PARENT_TRANSPORT.call(action,data);}
+ await waitBridge();
+ return new Promise((resolve,reject)=>{
+ let settled=false;
+ const finish=(ok,v)=>{if(settled)return;settled=true;clearTimeout(timer);console.log('STS RPC '+action+' '+(Date.now()-started)+' ms '+(ok?'OK':'FAILED'));ok?resolve(v):reject(v);};
+ const write=/Create$|^update$|^delete|^save|^issue|^voucherChange$|^resend|^annotate|^archive/.test(action),seconds=write?90:45;
+ const timer=setTimeout(()=>finish(false,Error(write?tr('ระบบยังไม่ยืนยันผลภายใน '+seconds+' วินาที กรุณาตรวจสอบสถานะรายการก่อนกดซ้ำ','The server has not confirmed the result within '+seconds+' seconds. Check the record before retrying.'):tr('ระบบตอบกลับเกิน 45 วินาที กรุณาลองโหลดใหม่','Server did not respond within 45 seconds. Please retry.'))),seconds*1000);
+ try{bridge().withSuccessHandler(v=>finish(true,v)).withFailureHandler(e=>finish(false,Error(e?.message||String(e)))).api(action,data);}catch(e){finish(false,e);}
+ });
+}
+function loading(on){busyCount=Math.max(0,busyCount+(on?1:-1));const bar=$('#busyBar'),label=$('#busyText');if(label)label.textContent=tr('กำลังดำเนินการ กรุณารอสักครู่…','Working, please wait…');if(bar)bar.hidden=busyCount===0;}
+async function run(fn){lastError='';loading(true);try{return await fn();}catch(e){console.error(e);lastError=e?.message||String(e);return null;}finally{loading(false);if(lastError&&!pageLoading)await Dialog.fire({icon:'error',title:tr('ไม่สามารถดำเนินการได้','Unable to continue'),text:lastError});}}
+async function success(text){return Dialog.fire({icon:'success',title:tr('สำเร็จ','Success'),text});}
+function data(form){return Object.fromEntries([...form.elements].filter(el=>el.name&&!el.disabled&&(el.type!=='radio'||el.checked)).map(el=>[el.name,el.type==='checkbox'?el.checked:el.value]));}
+function restore(form,values){if(!form)return;Object.entries(values||{}).forEach(([k,v])=>{let el=form.elements.namedItem(k);if(el){if(el.type==='checkbox')el.checked=v;else el.value=v;}});}
+function hero(title,subtitle){return '<section class="hero"><div class="eyebrow">SHARE THE SUCCESS</div><h2>'+esc(title)+'</h2><p>'+esc(subtitle)+'</p></section>';}
+function table(headers,rows){return '<div class="tablewrap"><table class="tbl"><thead><tr>'+headers.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+ (rows.length?rows.map(r=>'<tr>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join(''):'<tr><td colspan="'+headers.length+'" class="empty">'+tr('ไม่พบข้อมูล','No records')+'</td></tr>')+'</tbody></table></div>';}
+const ICONS={dashboard:'<rect x="3" y="3" width="7" height="7" rx="1.3"/><rect x="14" y="3" width="7" height="7" rx="1.3"/><rect x="3" y="14" width="7" height="7" rx="1.3"/><rect x="14" y="14" width="7" height="7" rx="1.3"/>',referral:'<path d="M15 5.5a4 4 0 1 1-8 0 4 4 0 0 1 8 0ZM3 20v-2a7 7 0 0 1 14 0v2M19 10v6M16 13h6"/>',admission:'<rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2h6v2M8 10h8M8 14h8M8 18h5"/>',status:'<rect x="3" y="4" width="18" height="17" rx="2"/><path d="M7 2v4M17 2v4M3 9h18m-13 6 3 3 5-5"/>',voucher:'<path d="M3 6h18v4a2 2 0 0 0 0 4v4H3v-4a2 2 0 0 0 0-4V6Z M14 7v2m0 3v1m0 3v1"/>',users:'<circle cx="9" cy="7" r="3"/><path d="M2 20v-2a7 7 0 0 1 14 0v2M17 4a3 3 0 0 1 0 6m1 4a4 4 0 0 1 4 4v2"/>',settings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2m10-10 2-2"/><circle cx="12" cy="12" r="8"/>',logs:'<path d="M6 3h9l4 4v14H6V3Zm9 0v5h4M9 12h7M9 16h7"/> '};
+const icon=k=>'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">'+(ICONS[k]||'')+'</svg>';
+let sidebarPinned=true, mobileOpen=false;
+try{sidebarPinned=localStorage.getItem('sts-sidebar-pinned')!=='false';}catch(e){}
+function isMobile(){return typeof window.matchMedia==='function'&&window.matchMedia('(max-width: 760px)').matches;}
+function sidebarState(){
+ const body=document.body,side=$('#sidebar'),toggle=$('#menuToggle');if(!body||!side||!toggle)return;
+ const staff=MODE==='staff'&&!!user;side.hidden=!staff;toggle.hidden=!staff;
+ const open=staff&&(isMobile()?mobileOpen:sidebarPinned);
+ body.classList.toggle('sidebar-open',staff&&isMobile()&&mobileOpen);
+ body.classList.toggle('sidebar-collapsed',!isMobile()&&!sidebarPinned);
+ toggle.setAttribute('aria-expanded',String(open));
+}
+function setSidebar(open){
+ if(isMobile())mobileOpen=open;else{sidebarPinned=open;try{localStorage.setItem('sts-sidebar-pinned',String(open));}catch(e){}}
+ sidebarState();
+}
+if(typeof window.addEventListener==='function'){window.addEventListener('resize',sidebarState);window.addEventListener('keydown',e=>{if(e.key==='Escape'&&mobileOpen)setSidebar(false);});}
+function nave(){
+ document.documentElement.lang=lang;
+ const nav=$('#nav');if(nav)nav.innerHTML=MODE==='parent'?'':Object.keys(labels).filter(k=>rights[k]).map(k=>'<button type="button" class="'+(menu===k?'active':'')+'" data-act="menu" data-id="'+k+'" '+(menu===k?'aria-current="page"':'')+'>'+icon(k)+'<span>'+esc(L(k))+'</span></button>').join('');
+ const identity=$('#identity');if(user&&identity){identity.hidden=false;identity.innerHTML='<span class="dot"></span>'+esc(user.name)+' · '+esc(user.role);}
+ const bc=$('#breadcrumb');if(bc)bc.innerHTML=esc(tr('ระบบโรงเรียน','School workspace'))+' &nbsp;/&nbsp; <b>'+esc(L(menu))+'</b>';
+ const w=$('#workspaceLabel');if(w)w.textContent=tr('เมนูระบบ','Workspace');
+ sidebarState();
+}
+function bootScreen(title,detail,isError=false,showAccount=false){
+ const box=$('#app');if(!box)return;
+ let h='<div class="card boot-card"><div class="boot-title">'+(isError?'':'<span class="spinner" aria-hidden="true"></span>')+'<h3>'+esc(title)+'</h3></div><div class="'+(isError?'boot-error':'muted')+'">'+esc(detail)+'</div>';
+ if(isError){h+='<div class="row mt-3">'+button(tr('ลองเชื่อมต่อใหม่','Retry connection'),'retry','','gold');
+ if(showAccount&&APP_URL)h+='<a class="btn light" target="_top" href="https://accounts.google.com/AccountChooser?continue='+encodeURIComponent(APP_URL)+'">'+tr('เข้าสู่ระบบด้วย Google / เปลี่ยนบัญชี','Sign in with Google / Change account')+'</a>';
+ h+='</div><p class="muted mt-3">'+tr('หากยังเข้าไม่ได้ ให้แจ้ง SuperAdmin พร้อมข้อความด้านบน (Version '+UI_VERSION+')','If this persists, send the message above to SuperAdmin (Version '+UI_VERSION+').')+'</p>';}
+ box.innerHTML=h+'</div>';
+}
+function checkVersion(b){if(!b||b.version!==UI_VERSION)throw Error(tr('เวอร์ชัน Code.gs และ index.html ไม่ตรงกัน กรุณาอัปเดตทั้งสองไฟล์','Code.gs and index.html versions differ. Update both files.'));}
+function applySettings(b){checkVersion(b);if(!b.opts||!b.config)throw Error(tr('ข้อมูลการตั้งค่าไม่ครบถ้วน','Incomplete settings response'));opts=b.opts;config=b.config;}
+function applyParentBoot(b){applySettings(b);parentOpen=b.open!==false;parentState='ready';}
+function updateParentNotice(){
+ const el=$('#parentConnection');if(el){el.innerHTML=parentNoticeContent();el.hidden=!el.innerHTML;}
+ const submit=$('#verifyForm [data-act=verifyStudent]');if(submit&&!referralActionPending)submit.disabled=parentState==='ready'&&!parentOpen;
+}
+function parentNoticeContent(){
+ if(parentState==='idle'&&window.STS_PARENT_TRANSPORT)return tr('ระบบจะตรวจสอบช่วงโครงการและข้อมูลนักเรียนเมื่อกดตรวจสอบข้อมูล','The programme period and student details are checked when you select Verify student.');
+ if(parentState==='loading')return '<span class="spinner" style="display:inline-block;vertical-align:middle;width:16px;height:16px;margin-right:8px"></span>'+tr('กำลังตรวจสอบช่วงโครงการ คุณสามารถกรอกรหัสและวันเกิดได้ทันที','Checking the programme period. You can enter the ID and date of birth now.');
+ if(parentState==='error')return tr('ยังโหลดการตั้งค่าไม่ได้ คุณยังสามารถกรอกข้อมูลและกดตรวจสอบนักเรียนได้ หรือกดเชื่อมต่อใหม่','Settings could not load. You can still enter details and verify the student, or retry.')+' '+button(tr('เชื่อมต่อใหม่','Retry'),'parentRetry','','light sm');
+ if(parentState==='ready'&&!parentOpen)return tr('เปิดรับการแนะนำ','Referral period')+' '+esc(config.projectStart)+' – '+esc(config.projectEnd)+' · '+tr('ขณะนี้ยังไม่เปิดรับรายการจริง หากเป็นการทดสอบให้ SuperAdmin เปิด Test Mode','Real submissions are closed. For testing, ask SuperAdmin to enable Test Mode.');
+ if(config.testMode==='YES')return tr('โหมดทดสอบ — รายการทดสอบจะไม่ส่งอีเมลหรือใช้สิทธิ์จริง','TEST MODE — no email or real benefits will be issued');
+ return '';
+}
+async function loadParentSettings(){
+ const request=++parentRequest;parentState='loading';updateParentNotice();
+ try{const b=await call('parentBoot');if(request!==parentRequest)return;applyParentBoot(b);}
+ catch(e){if(request!==parentRequest)return;console.warn('Parent settings:',e.message);parentState='error';}
+ finally{if(request===parentRequest)updateParentNotice();}
+}
+function staffSettings(){
+ if(staffSettingsReady)return Promise.resolve();
+ if(!staffSettingsPromise){staffSettingsPromise=call('staffSettings').then(b=>{applySettings(b);staffSettingsReady=true;}).finally(()=>{staffSettingsPromise=null;});}
+ return staffSettingsPromise;
+}
+async function boot(){
+ if(booting)return;
+ if(MODE==='parent'){
+  if(document.body){document.body.classList.add('parent-mode');document.body.classList.remove('auth-pending');}
+  bootReady=true;parentState='loading';nave();renderReferral();
+  if(window.STS_PARENT_TRANSPORT){parentState='idle';updateParentNotice();window.STS_PARENT_TRANSPORT.warm();return;}
+  return loadParentSettings();
+ }
+ booting=true;bootReady=false;
+ if(document.body){document.body.classList.add('auth-pending');}
+ bootScreen(tr('กำลังตรวจสอบบัญชี Google','Checking Google account'),tr('ตรวจสอบสิทธิ์ผู้ใช้งานเท่านั้น ไม่ต้องรอ Dashboard หรือฐานนักเรียน','Checking access rights only; dashboard and student data are loaded separately.'));
+ try{
+  const b=await call('staffBoot');checkVersion(b);
+  if(!b.user||!b.rights)throw Error(tr('ข้อมูลสิทธิ์ไม่ครบถ้วน','Incomplete access rights'));
+  user=b.user;rights=b.rights;
+  if(b.opts&&b.config){applySettings(b);staffSettingsReady=true;}
+  console.log('STS staff authenticated '+(Date.now()-UI_STARTED)+' ms');
+  bootReady=true;booting=false;if(document.body)document.body.classList.remove('auth-pending');nave();
+  // Launch dashboard independently. Staff can navigate while it is loading.
+  const dash=openMenu(menu);
+  // Keep the write/log RPC from competing with the initial dashboard read.
+  await dash;
+  void call('staffLoginAudit').catch(e=>console.warn('Login audit sheet:',e.message));
+ }catch(e){console.error('Boot error',e);bootReady=false;user=null;rights={};if(document.body)document.body.classList.add('auth-pending');nave();
+  bootScreen(tr('ไม่สามารถเข้าสู่ระบบได้','Unable to connect'),e?.message||String(e),true,true);
+  if(window.Swal?.fire)void Dialog.fire({icon:'error',title:tr('ไม่สามารถเข้าสู่ระบบได้','Unable to connect'),text:e?.message||String(e)});
+ }finally{booting=false;}
+}
+function menuFailure(detail){
+ if(window.Swal?.fire)void Dialog.fire({icon:'error',title:tr('ไม่สามารถโหลดข้อมูล','Unable to load section'),text:detail||tr('ไม่พบข้อมูลตอบกลับ','No response')});
+ $('#app').innerHTML=hero(L(menu),tr('ไม่สามารถโหลดข้อมูลในส่วนนี้ได้','Unable to load this section'))+'<div class="card"><div class="boot-error">'+esc(detail||tr('ไม่พบข้อมูลตอบกลับ','No response'))+'</div>'+button(tr('ลองโหลดใหม่','Retry this page'),'retryMenu','','gold')+'<p class="muted mt-3">'+tr('คุณยังสามารถเลือกใช้งานเมนูอื่นได้จากแถบเมนูด้านซ้าย','Other allowed menus remain available in the sidebar.')+'</p></div>';
+}
+async function openMenu(m){
+ if(MODE==='staff'&&!rights[m])return;
+ if(!bootReady&&MODE==='staff')return;
+ const epoch=++navEpoch;menu=m;page=1;filter='';listMode='records';verified=null;lastError='';if(isMobile())setSidebar(false);nave();
+ if(chart){try{chart.destroy();}catch(e){}chart=null;}
+ if(m==='referral'){if(MODE==='parent'){renderReferral();return;}renderReferralHome();return;}
+ if(m==='dashboard'){pageLoading=false;return renderDashboard(false,epoch);}
+ pageLoading=true;const app=$('#app');app.innerHTML=hero(L(m),tr('กำลังโหลดข้อมูลล่าสุด…','Loading latest data…'))+'<div class="card" role="status"><span class="spinner" aria-hidden="true"></span><p class="muted mt-3">'+tr('กำลังดึงข้อมูลจากฐานข้อมูล','Reading database')+'</p></div>';
+ try{
+  if(['admission','status','voucher'].includes(m))await staffSettings();
+  if(epoch!==navEpoch)return;
+  if(['admission','status','voucher'].includes(m))await loadRecords();
+  else if(m==='users')await renderUsers();
+  else if(m==='settings')await renderSettings();
+  else if(m==='logs')await renderLogs();
+  if(lastError)menuFailure(lastError);
+ }catch(e){console.error('Page load',e);menuFailure(e?.message||String(e));}finally{pageLoading=false;}
+}
+function renderReferralHome(){
+ $('#app').innerHTML=hero(L('referral'),tr('ตรวจสอบนักเรียนเอกตรา บันทึกการแนะนำ และค้นหาประวัติ','Verify an Ektra student, enter a referral and review records'))+'<div class="card row">'+button(tr('+ แนะนำนักเรียน','+ New referral'),'newReferral','','gold')+button(tr('รายการแนะนำทั้งหมด','All referrals'),'referralList','','light')+'</div><div id="refBody"></div>';renderReferral('refBody');
+}
+function renderReferral(container='app',saved={}){
+ const s=verified?.student;
+ const top=container==='app'?hero(tr('แบ่งปันความสำเร็จไปด้วยกัน','Share your success'),tr('ขอบคุณผู้ปกครองที่แบ่งปันประสบการณ์ที่ดี และแนะนำครอบครัวใหม่ให้กับโรงเรียน','Thank you for sharing your experience and welcoming new families to our school.')):'';
+ let html=top+'<div class="parent-width"><div class="steps"><span class="step '+(!s?'on':'')+'">01 '+tr('ยืนยันนักเรียน','Verify student')+'</span><span class="step '+(s?'on':'')+'">02 '+tr('กรอกข้อมูล','Referral details')+'</span><span class="step">03 '+tr('ตรวจสอบและบันทึก','Review & submit')+'</span></div>';
+ const closed=MODE==='parent'?(parentState==='ready'&&!parentOpen):(staffSettingsReady&&config.testMode!=='YES'&&(today()<config.projectStart||today()>config.projectEnd));
+ if(MODE==='parent'){const note=parentNoticeContent();html+='<div id="parentConnection" class="notice" '+(!note?'hidden':'')+'>'+note+'</div>';}
+ else{
+  if(config.testMode==='YES')html+='<div class="notice">'+tr('โหมดทดสอบ — รายการทดสอบจะไม่ส่งอีเมลหรือใช้สิทธิ์จริง','TEST MODE — no email or real benefits will be issued')+'</div>';
+  if(closed)html+='<div class="notice">'+tr('เปิดรับการแนะนำ','Referral period')+' '+esc(config.projectStart)+' – '+esc(config.projectEnd)+'</div>';
+ }
+ if(!s){
+ html+='<div class="card section-card verify-card">'+sectionHeading('status',tr('ยืนยันสถานะนักเรียนโรงเรียนสารสาสน์เอกตรา','Verify current Ektra student'))+'<p class="muted mb-4">'+tr('กรุณากรอกรหัสนักเรียนและวันเดือนปีเกิด เพื่อตรวจสอบข้อมูลและเริ่มบันทึกการแนะนำ','Enter student ID and date of birth to verify and begin.')+'</p><form id="verifyForm" method="post" target="_self" onsubmit="return false;"><div class="grid2">'+field(tr('รหัสนักเรียน','Student ID'),'studentCode','','text','required inputmode="numeric" pattern="[0-9๐-๙]{4,5}" maxlength="5" autocomplete="off" placeholder="12345"',tr('กรุณากรอกรหัสนักเรียนเป็นตัวเลข 4-5 หลัก','Enter a student ID of 4–5 digits.'))+field(tr('วันเดือนปีเกิด (ค.ศ.)','Date of birth (AD)'),'dob','','date','required','')+'<ul class="field-hints" style="grid-column:2"><li>'+tr('ใช้ยืนยันตัวตนของนักเรียนก่อนแสดงข้อมูล','Used to verify the student before displaying information.')+'</li><li>'+tr('กรุณากดเลือกวันเดือนปีเกิดจากปุ่มปฏิทิน','Select the date of birth using the calendar button.')+'</li><li>'+tr('ปฏิทินบนมือถืออาจแสดงปี พ.ศ. ตามการตั้งค่าภาษา/ภูมิภาคของอุปกรณ์ ระบบจะปรับวันที่เป็นรูปแบบมาตรฐานเพื่อค้นหาข้อมูลโดยอัตโนมัติ','Mobile calendars may display Buddhist years depending on your device’s language/region. The system automatically normalizes the date for lookup.')+'</li></ul>'+'</div><button class="btn gold mt-4" type="button" data-act="verifyStudent" '+(MODE==='parent'&&closed?'disabled':'')+'>'+tr('ตรวจสอบข้อมูล','Verify student')+'</button></form></div>';
+ }else{
+ const h=verified.history;
+ html+='<div class="card section-card student"><div class="row between">'+sectionHeading('referral',tr('1. ข้อมูลนักเรียนผู้แนะนำ','1. Referring student'))+button(tr('เปลี่ยนนักเรียน','Change student'),'resetReferral','','light sm')+'</div><div class="grid4">'+kv(tr('รหัสนักเรียน','Student ID'),s.studentId)+kv(tr('วันเดือนปีเกิด (ค.ศ.)','DOB (AD)'),s.dob)+kv(tr('ชั้น / ห้อง','Grade / Room'),s.grade+' / '+s.room)+kv(tr('สถานะ','Status'),s.studentStatus)+'</div><div class="grid2 mt-3">'+kv(tr('ชื่อ (TH)','First name (TH)'),s.thFirst)+kv(tr('นามสกุล (TH)','Surname (TH)'),s.thLast)+kv(tr('ชื่อ (EN)','First name (EN)'),s.enFirst)+kv(tr('นามสกุล (EN)','Surname (EN)'),s.enLast)+'</div></div>';
+ if(h.length)html+='<div class="card"><h3>'+tr('ประวัติการแนะนำ','Referral history')+' ('+h.length+')</h3>'+table([tr('ลำดับ','No.'),tr('นักเรียนใหม่','New student'),tr('ชั้น','Grade'),tr('สมัครเรียน','Application'),tr('มอบตัว','Enrolment'),tr('เข้าเรียน','Attendance')],h.map(r=>[esc(r.seq),esc(r.applicant),esc(r.targetGrade),pill(r.apply,'apply'),pill(r.enrol,'enrol'),pill(r.attend,'attend')]))+'</div>';
+ html+='<form id="refForm" method="post" target="_self" onsubmit="return false;"><div class="card section-card referrer">'+sectionHeading('users',tr('2. ข้อมูลผู้แนะนำ','2. Referrer details'))+'<div class="grid2">'+relationChoices()+'<div id="otherRelationWrap" hidden>'+field(tr('ความสัมพันธ์ (กรณีอื่นๆ)','Other relationship'),'otherRelation','','text','maxlength="200"')+'</div>'+field(tr('ชื่อผู้แนะนำ','First name'),'refFirst','','text','required maxlength="200"')+field(tr('นามสกุลผู้แนะนำ','Surname'),'refLast','','text','required maxlength="200"')+field(tr('เบอร์โทรศัพท์','Phone'),'phone','','tel','required pattern="[0-9]{10}" maxlength="10"',tr('ตัวเลข 10 หลัก ไม่ต้องมีขีด','10 digits without hyphens'))+field(tr('อีเมลสำหรับติดต่อ','Contact email'),'email','','email','required maxlength="254"',tr('สำหรับรับอีเมลยืนยันจากโรงเรียน','Confirmation will be sent here'))+'</div></div><div class="card section-card applicant">'+sectionHeading('admission',tr('3. ข้อมูลนักเรียนใหม่ที่แนะนำ','3. New student details'))+'<div class="grid2">'+field(tr('ชื่อ-นามสกุลนักเรียนใหม่','New student full name'),'applicant','','text','required maxlength="200"')+select(tr('ระดับชั้นที่สมัคร','Target grade'),'targetGrade',opt('grade'))+'</div></div><div class="card">'+check(tr('ข้าพเจ้ายืนยันว่าเป็นผู้ปกครอง/ผู้ได้รับอนุญาตให้กรอกข้อมูล ไม่ใช่บุคลากรในเครือสารสาสน์ และได้รับอนุญาตจากครอบครัวนักเรียนใหม่ให้แจ้งข้อมูลต่อโรงเรียน โดยรับทราบว่าโรงเรียนจะยึดชื่อผู้แนะนำในใบสมัครเป็นที่สิ้นสุด','I am a parent / authorised person, not Sarasas staff, permitted to share the new student details, and understand that the referrer on the application is final.'),'accept')+'<p class="muted">'+tr('โรงเรียนใช้ข้อมูลเพื่อตรวจสอบสิทธิ์ ติดต่อ และดำเนินโครงการ Share the Success เท่านั้น','Information is used for eligibility, contact and programme administration.')+'</p><p class="muted">'+tr('สิทธิ์จะได้รับเมื่อโรงเรียนตรวจสอบคุณสมบัติ การสมัคร การมอบตัว การชำระค่าเทอมครบ และการเข้าเรียนครบภาคเรียนแรกแล้ว','Eligibility is subject to verified qualifications, application, enrolment, full payment and first-term completion.')+'</p><div><button class="btn gold mt-4" type="button" data-act="reviewReferral" '+(closed?'disabled':'')+'>'+tr('ตรวจสอบข้อมูลก่อนบันทึก','Review details')+'</button></div></div></form>';
+ }
+ $('#'+container).innerHTML=html+'</div>';restore($('#verifyForm'),saved);restore($('#refForm'),saved);if(s)toggleOther();
+}
+function toggleOther(){const f=$('#refForm');if(!f)return;const r=f.elements.relation.value,el=f.elements.otherRelation;el.required=r==='อื่นๆ';el.disabled=r!=='อื่นๆ';if(el.disabled)el.value='';const wrap=$('#otherRelationWrap');if(wrap)wrap.hidden=el.disabled;}
+function changeRelation(){let f=$('#refForm');if(!f||!verified)return;toggleOther();let r=f.elements.relation.value,s=verified.student,source=r==='บิดา'?s.father:r==='มารดา'?s.mother:null;let a=source?(source[lang].some(Boolean)?source[lang]:source[lang==='th'?'en':'th']):['',''];f.elements.refFirst.value=a[0];f.elements.refLast.value=a[1];}
+async function verifyForm(f){
+ const v=data(f);const result=await run(()=>call(MODE==='parent'?'parentVerify':'staffVerify',{id:v.studentCode,dob:v.dob}));if(result){if(result.boot){if(MODE==='parent'){parentRequest++;applyParentBoot(result.boot);}else{applySettings(result.boot);staffSettingsReady=true;}}verified=result;renderReferral(MODE==='parent'?'app':'refBody');}
+}
+async function reviewForm(f){
+ const p=data(f);if(!p.accept){await Dialog.fire({icon:'warning',text:tr('กรุณายืนยันเงื่อนไขก่อนบันทึก','Please confirm the conditions.')});return;}
+ const s=verified.student;
+ const steps=document.querySelectorAll?document.querySelectorAll('.step'):[];if(steps.length===3){steps[1].classList.remove('on');steps[2].classList.add('on');}
+ const titleName=lang==='th'?(s.studentTH||s.studentEN):(s.studentEN||s.studentTH);
+ const reviewHTML=reviewCard('student','referral',tr('ข้อมูลนักเรียนผู้แนะนำ','Referring student'),[
+ [tr('รหัสนักเรียน','Student ID'),s.studentId],[tr('ชื่อ นามสกุล','Full name'),titleName],[tr('ชั้นและห้อง','Grade and room'),[s.grade,s.room].filter(Boolean).join(' / ')]])
+ +reviewCard('referrer','users',tr('ข้อมูลผู้แนะนำ','Referrer'),[
+ [tr('ผู้แนะนำ','Relationship'),p.relation==='อื่นๆ'?displayRelation(p.relation)+' ('+p.otherRelation+')':displayRelation(p.relation)],[tr('ชื่อ นามสกุล','Full name'),p.refFirst+' '+p.refLast],[tr('เบอร์โทรศัพท์','Phone'),p.phone],[tr('อีเมลสำหรับติดต่อ','Contact email'),p.email]])
+ +reviewCard('applicant','admission',tr('ข้อมูลนักเรียนใหม่ที่แนะนำ','New student'),[
+ [tr('ชื่อ-นามสกุลนักเรียนใหม่','New student full name'),p.applicant],[tr('ระดับชั้นที่สมัคร','Target grade'),display('grade',p.targetGrade)]]);
+ const review=await Dialog.fire({title:tr('ตรวจสอบและบันทึก','Review & submit'),html:reviewHTML,width:740,customClass:{popup:'review-shell'},showCancelButton:true,confirmButtonText:tr('บันทึกข้อมูล','Submit referral'),cancelButtonText:tr('กลับไปแก้ไข','Edit')});
+ if(steps.length===3){steps[2].classList.remove('on');steps[1].classList.add('on');}
+ if(!review.isConfirmed)return;
+ const r=await run(()=>call(MODE==='parent'?'parentCreate':'staffCreate',{...p,token:verified.token}));if(r){verified=null;await Dialog.fire({icon:r.mail==='FAILED'?'warning':'success',title:tr('บันทึกข้อมูลเรียบร้อยแล้ว','Referral saved'),text:tr('ลำดับ ','Referral no. ')+r.seq+' · '+tr('เลขที่รายการ ','Reference ')+r.id+'\n'+(r.mail==='SENT'?tr('ส่งอีเมลยืนยันแล้ว','Confirmation sent'):r.mail==='TEST'?tr('โหมดทดสอบ ไม่ส่งอีเมล','Test mode, email not sent'):['QUEUED','SENDING'].includes(r.mail)?tr('ระบบจะส่งอีเมลยืนยันอัตโนมัติ กรุณาตรวจสอบกล่องจดหมาย','Confirmation will be sent automatically. Please check your inbox.'):tr('บันทึกแล้ว แต่ส่งอีเมลไม่สำเร็จ โปรดติดต่อโรงเรียน','Saved; email failed. Contact school.'))});renderReferral(MODE==='parent'?'app':'refBody');}
+}
+function displayRelation(r){const o=rels.find(o=>o.key===r);return o?tr(o.th,o.en):r;}
+function loadChartLibrary(){if(window.ApexCharts||typeof document.createElement!=='function')return;try{if(document.querySelector('script[data-sts-chart]'))return;const tag=document.createElement('script');tag.src='https://cdn.jsdelivr.net/npm/apexcharts';tag.async=true;tag.dataset.stsChart='1';document.head.appendChild(tag);}catch(e){}}
+async function renderDashboard(force=false,epoch=++navEpoch){
+ loadChartLibrary();
+ const app=$('#app');app.innerHTML=hero(tr('ภาพรวมโครงการ','Programme overview'),tr('กำลังโหลดข้อมูลสรุป · เลือกเมนูอื่นได้ทันที','Loading summary · other menus are already available'))+'<div class="card" role="status"><span class="spinner" aria-hidden="true"></span><p class="muted mt-3">'+tr('กำลังคำนวณข้อมูลจากฐานข้อมูล','Loading dashboard data')+'</p></div>';
+ let d;try{d=await call('dashboard',{force});}catch(e){if(epoch===navEpoch&&menu==='dashboard')menuFailure(e.message);return;}
+ if(epoch!==navEpoch||menu!=='dashboard')return;
+ if(!d){menuFailure(tr('ไม่พบข้อมูลตอบกลับ','No dashboard response'));return;}
+ const pct=(n,t)=>t?Math.round(n/t*1000)/10:0;
+ const metric=(label,n,t)=>'<div class="metric"><span class="metric-icon">'+icon('dashboard')+'</span><div class="label">'+esc(label)+'</div><div class="value">'+n.toLocaleString()+'</div>'+ (t!==undefined?'<div class="muted">'+pct(n,t)+'% · '+tr('จาก','of')+' '+t+'</div><div class="progress"><span style="width:'+Math.min(100,pct(n,t))+'%"></span></div>':'')+'</div>';
+ const stages=[[tr('สมัครเรียน','Applied'),d.applied],[tr('มอบตัว','Enrolled'),d.enrolled],[tr('เข้าเรียนครบเทอม','Completed'),d.completed],[tr('ผ่านเกณฑ์ทั้งหมด','Eligible'),d.eligible],[tr('ได้รับ Voucher','Voucher received'),d.vouchers]];
+ if(chart){chart.destroy();chart=null;}
+ $('#app').innerHTML=hero(tr('ภาพรวมโครงการ','Programme overview'),tr('ติดตามจำนวนผู้แนะนำและความคืบหน้าของนักเรียนใหม่','Monitor referrers and the progress of referred applicants'))+'<div class="row between mb-4"><strong>'+tr('สรุปข้อมูลล่าสุด','Latest summary')+'</strong>'+button(tr('↻ รีเฟรช','↻ Refresh'),'refresh','','light')+'</div><div class="grid3 mb-4">'+metric(tr('นักเรียนปัจจุบันทั้งหมด','Current students'),d.total)+metric(tr('นักเรียนที่เป็นผู้แนะนำ','Referring students'),d.unique,d.total)+metric(tr('นักเรียนใหม่ที่แนะนำ (รายการ)','Referred applicants (records)'),d.referrals)+'</div><div class="grid3 mb-4">'+stages.map(([s,n])=>metric(s,n,d.referrals)).join('')+metric(tr('ได้รับสิทธิประโยชน์รวม','All benefits issued'),d.benefits,d.referrals)+'</div><div class="grid2 dashboard-grid"><div class="card"><h3>'+tr('ความคืบหน้า','Referral progress')+'</h3><div id="stageChart"></div></div><div class="card"><h3>'+tr('สถานะและสัดส่วน','Status and proportions')+'</h3>'+table([tr('สถานะ','Stage'),tr('แล้ว','Complete'),tr('ยังไม่ / อื่นๆ','Other'),'%'],stages.map(([s,n])=>[esc(s),n,d.referrals-n,pct(n,d.referrals)+'%']))+'</div></div>';
+ const target=$('#stageChart'),fallback=()=>{if(target)target.innerHTML='<div class="chart-fallback">'+stages.map(([label,n])=>'<div><div class="chart-row"><span>'+esc(label)+'</span><strong>'+n+'</strong></div><div class="chart-track"><span style="width:'+Math.min(100,pct(n,d.referrals))+'%"></span></div></div>').join('')+'</div>';};fallback();
+ if(window.ApexCharts&&target){try{target.innerHTML='';chart=new window.ApexCharts(target,{chart:{type:'bar',height:300,toolbar:{show:false},fontFamily:'Sarabun'},series:[{name:tr('จำนวน','Count'),data:stages.map(x=>x[1])}],xaxis:{categories:stages.map(x=>x[0])},plotOptions:{bar:{horizontal:true,borderRadius:5}},colors:['#285087'],dataLabels:{enabled:true},grid:{borderColor:'#e4e9f0'}});Promise.resolve(chart.render()).catch(e=>{console.warn('Chart fallback',e);fallback();});}catch(e){console.warn('Chart fallback',e);fallback();}}
+}
+async function loadRecords(){
+ const res=await run(()=>call('list',{menu}));if(!res)return;records=res.rows;vouchers=res.vouchers;renderRecords();
+}
+function renderRecords(){
+ const ref=menu==='referral',v=menu==='voucher';const target=ref?'refBody':'app';
+ const rows=records.filter(r=>Object.values(r).join(' ').toLowerCase().includes(filter.toLowerCase()));
+ const vs=vouchers.filter(r=>Object.values(r).join(' ').toLowerCase().includes(filter.toLowerCase()));
+ const chosen=v&&listMode==='vouchers'?vs:rows;
+ const pages=Math.max(1,Math.ceil(chosen.length/20));page=Math.min(page,pages);const slice=chosen.slice((page-1)*20,page*20);
+ let t='<div class="card"><div class="row between mb-4"><h3 style="margin:0">'+(v?tr('ตรวจสอบสิทธิ์และออก Voucher','Eligibility and issuance'):tr('รายการทั้งหมด','All records'))+'</h3>'+button(tr('↻ รีเฟรช','↻ Refresh'),'refreshRecords','','light sm')+'</div>';
+ if(!v&&!ref&&can(menu,'C'))t+='<div class="row mb-3">'+button(tr('+ เพิ่มรายการแนะนำ','+ New referral'),'createShared','','gold')+'</div>';
+ if(v)t+='<div class="row mb-3">'+button(tr('รายการตรวจสอบสิทธิ์','Eligibility records'),'voucherTab','records',listMode==='records'?'gold':'light')+button(tr('ประวัติ Voucher','Voucher history'),'voucherTab','vouchers',listMode==='vouchers'?'gold':'light')+'</div>';
+ t+='<div class="row mb-3"><input class="search" id="search" placeholder="'+esc(tr('ค้นหารหัส ชื่อ สถานะ...','Search ID, name, status...'))+'" value="'+esc(filter)+'"><span class="muted">'+chosen.length+' '+tr('รายการ','records')+'</span></div>';
+ if(v&&listMode==='vouchers'){
+ t+=table([tr('เลข Voucher','Voucher ID'),tr('ผู้รับ','Recipient'),tr('นักเรียนใหม่','Applicant'),tr('มูลค่า','Amount'),tr('วิธีรับสิทธิ์','Method'),tr('สถานะ','Status'),tr('วันที่ส่ง','Sent date'),tr('ดำเนินการ','Actions')],slice.map(r=>[esc(r.id),esc(r.recipient),esc(r.applicant),esc(Number(r.amount).toLocaleString()+' THB'),esc(r.method),pill(r.status),esc(r.sentAt||'—'),'<div class="row">'+(r.fileId?button('PDF','pdf',r.id,'light sm'):'')+(r.status!=='VOID'&&can('voucher','D')?button(tr('ยกเลิก','Void'),'voidVoucher',r.id,'danger sm'):'')+(['SENDING','MAIL_UNCERTAIN','PROCESSING','GEN_FAILED'].includes(r.status)&&can('voucher','U')?button(tr('ยืนยันผล','Reconcile'),'reconcileVoucher',r.id,'light sm'):'')+'</div>']));
+ }else{
+ const hdr=[tr('ลำดับ','No.'),tr('วันที่กรอก','Submitted'),tr('นักเรียนผู้แนะนำ','Referring student'),tr('ผู้แนะนำ','Referrer'),tr('นักเรียนใหม่','Applicant')];
+ if(menu!=='status')hdr.push(tr('สมัครเรียน','Application'));
+ if(menu==='status'||v||ref)hdr.push(tr('มอบตัว','Enrolment'),tr('เข้าเรียน','Attendance'));
+ if(v)hdr.push(tr('สิทธิ์ / Voucher','Eligibility / Voucher'));
+ hdr.push(tr('ดำเนินการ','Actions'));
+ t+=table(hdr,slice.map(r=>{
+ const ret=[esc(r.seq)+(r.testRecord==='YES'?'<div class="pill yellow">TEST</div>':''),esc(r.created),'<strong>'+esc(r.studentId+' · '+(lang==='th'?r.studentTH:r.studentEN||r.studentTH))+'</strong><div class="subline">'+esc(r.grade+' / '+r.room)+'</div>',esc(r.refFirst+' '+r.refLast)+'<div class="subline">'+esc(r.phone)+'<br>'+esc(r.email)+'</div>',esc(r.applicant)+'<div class="subline">'+esc(r.targetGrade)+'</div>'];
+ if(menu!=='status')ret.push(pill(r.apply,'apply')+'<div class="subline">'+esc(r.applyDate)+'</div>');
+ if(menu==='status'||v||ref)ret.push(pill(r.enrol,'enrol'),pill(r.attend,'attend'));
+ const issued=vouchers.find(x=>x.referralId===r.id&&x.status!=='VOID');
+ if(v)ret.push(issued?pill(issued.status):r.eligible?'<span class="pill green">'+tr('ผ่านเกณฑ์','Eligible')+'</span>':'<span class="pill yellow">'+tr('ยังไม่ครบเงื่อนไข','Not eligible')+'</span>');
+ ret.push('<div class="row">'+button(tr('ดูข้อมูล','View'),'view',r.id,'light sm')+(v?(button(tr('ตัวอย่าง PDF','PDF preview'),'previewVoucher',r.id,'light sm')+(r.eligible&&!issued?button(tr('ออก Voucher','Issue voucher'),'issue',r.id,'gold sm'):'')):(can(menu,'U')?button(tr('ดำเนินการ','Edit'),'edit',r.id,'sm'):'')+(can(menu,'D')?button(tr('ลบ','Delete'),'delete',r.id,'danger sm'):'') )+'</div>');return ret;
+ }));
+ }
+ t+='<div class="row pagination">'+button('‹','prev','','light sm')+'<span class="muted">'+page+' / '+pages+'</span>'+button('›','next','','light sm')+'</div></div>';
+ $('#'+target).innerHTML=(ref?'':hero(L(menu),v?tr('ตรวจสอบเงื่อนไขก่อนส่งมอบสิทธิประโยชน์','Verify eligibility before awarding benefits'):tr('ติดตามและอัปเดตข้อมูลนักเรียนใหม่','Track and update new applicants')))+t;
+}
+function details(r){return '<div class="details">'+[
+ [tr('รหัสนักเรียน','Student ID'),r.studentId],[tr('นักเรียนผู้แนะนำ','Referring student'),r.studentTH+' / '+r.studentEN],[tr('ชั้น / ห้อง','Grade / Room'),r.grade+' / '+r.room],[tr('ผู้แนะนำ','Referrer'),r.refFirst+' '+r.refLast],[tr('เบอร์โทร','Phone'),r.phone],[tr('อีเมล','Email'),r.email],[tr('นักเรียนใหม่','Applicant'),r.applicant],[tr('ระดับชั้น','Target grade'),r.targetGrade],[tr('สมัครเรียน','Application'),display('apply',r.apply)+' '+r.applyDate],[tr('มอบตัว','Enrolment'),display('enrol',r.enrol)+' '+r.enrolDate],[tr('เข้าเรียน','Attendance'),display('attend',r.attend)+' '+r.attendDate],[tr('อีเมลยืนยัน','Confirmation email'),mailLabel(r.confirmMail)],[tr('หมายเหตุการสมัคร','Application note'),r.applyNote],[tr('หมายเหตุการมอบตัว','Enrolment note'),r.enrolNote],[tr('หมายเหตุการเข้าเรียน','Attendance note'),r.attendNote],[tr('ชำระค่าเทอมครบ','Fully paid'),r.paidFull+' '+r.paidDate]
+ ].map(x=>kv(...x)).join('')+'</div>';}
+async function modalForm(title,html,initial={},extra={}){
+ return Dialog.fire({title,html:'<form id="modalForm" method="post" target="_self" onsubmit="return false;">'+html+'</form>',width:780,showCancelButton:true,confirmButtonText:tr('บันทึก','Save'),cancelButtonText:tr('ยกเลิก','Cancel'),didOpen:()=>restore($('#modalForm'),initial),preConfirm:()=>{let f=$('#modalForm');if(!f.reportValidity()){Dialog.showValidationMessage(tr('กรุณาตรวจสอบข้อมูล','Please check the fields'));return false;}return data(f);},...extra});
+}
+async function editRecord(r){
+ let html=details(r);
+ if(menu==='referral')html+='<div class="grid2">'+select(tr('ผู้แนะนำ','Relationship'),'relation',rels,r.relation)+field(tr('ความสัมพันธ์อื่นๆ','Other relationship'),'otherRelation',r.otherRelation)+field(tr('ชื่อ','First name'),'refFirst',r.refFirst,'text','required')+field(tr('นามสกุล','Surname'),'refLast',r.refLast,'text','required')+field(tr('โทรศัพท์','Phone'),'phone',r.phone,'tel','required pattern="[0-9]{10}"')+field(tr('อีเมล','Email'),'email',r.email,'email','required')+field(tr('นักเรียนใหม่','Applicant'),'applicant',r.applicant,'text','required')+select(tr('ระดับชั้น','Grade'),'targetGrade',opt('grade'),r.targetGrade)+'</div>';
+ if(menu==='admission')html+='<div class="grid2">'+field(tr('เบอร์โทร','Phone'),'phone',r.phone,'tel','required pattern="[0-9]{10}"')+field(tr('อีเมล','Email'),'email',r.email,'email','required')+select(tr('สถานะการสมัคร','Application status'),'apply',opt('apply'),r.apply)+field(tr('วันที่สถานะ','Status date'),'applyDate',r.applyDate,'date')+'</div>'+area(tr('หมายเหตุ','Note'),'applyNote',r.applyNote)+check(tr('ยืนยันชื่อผู้แนะนำตรงกับใบสมัครและเป็นผู้แนะนำเพียงครอบครัวเดียว','Referrer matches the application and only one family is named'),'confirmedReferrer',r.confirmedReferrer==='YES')+check(tr('นักเรียนใหม่ไม่เคยเรียนเอกตราและไม่ใช่พี่น้องร่วมบิดา/มารดาของนักเรียนปัจจุบัน','New student has not studied at Ektra and is not a sibling of a current student'),'eligibleApplicant',r.eligibleApplicant==='YES')+check(tr('ผู้แนะนำเป็นผู้ปกครองนักเรียนปัจจุบันและไม่ใช่บุคลากรในเครือสารสาสน์','Current parent and not Sarasas staff'),'eligibleReferrer',r.eligibleReferrer==='YES')+check(tr('ส่งอีเมลยืนยันอีกครั้งหลังบันทึก (รวมถึงกรณีแก้ไขอีเมล)','Resend confirmation after saving, including an email change'),'resend');
+ if(menu==='status')html+='<div class="grid2">'+select(tr('สถานะการมอบตัว','Enrolment status'),'enrol',opt('enrol'),r.enrol)+field(tr('วันที่มอบตัว','Enrolment date'),'enrolDate',r.enrolDate,'date')+'</div>'+area(tr('หมายเหตุการมอบตัว','Enrolment note'),'enrolNote',r.enrolNote)+'<div class="grid2">'+select(tr('สถานะการเข้าเรียน','Attendance status'),'attend',opt('attend'),r.attend)+field(tr('วันที่สถานะเข้าเรียน','Attendance date'),'attendDate',r.attendDate,'date')+'</div>'+area(tr('หมายเหตุการเข้าเรียน','Attendance note'),'attendNote',r.attendNote)+check(tr('ตรวจสอบแล้ว: ชำระค่าเทอมครบถ้วน','Verified: tuition paid in full'),'paidFull',r.paidFull==='YES')+field(tr('วันที่ชำระครบ','Full payment date'),'paidDate',r.paidDate,'date')+check(tr('นักเรียนผู้แนะนำแจ้งความประสงค์ลาออกในปีการศึกษาหน้า','Referring student intends to leave next academic year'),'withdrawNext',r.withdrawNext==='YES');
+ const ans=await modalForm(tr('ดำเนินการ','Update record'),html);
+ if(!ans.isConfirmed)return;
+ const done=await run(()=>call('update',{...ans.value,menu,id:r.id,version:r.version}));
+ if(done){if(menu==='admission'&&ans.value.resend){const sent=await run(()=>call('resendConfirmation',{id:r.id}));if(!sent)await Dialog.fire({icon:'warning',text:tr('บันทึกแล้ว แต่อีเมลไม่สำเร็จ','Saved; mail failed')});}await success(tr('บันทึกข้อมูลแล้ว','Record updated'));await loadRecords();}
+}
+function downloadPDF(p){const bytes=Uint8Array.from(atob(p.data),c=>c.charCodeAt(0));const url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));const link=document.createElement('a');link.href=url;link.download=p.name;link.click();setTimeout(()=>URL.revokeObjectURL(url),3000);}
+async function issue(r){
+ const exception=/^(year\s*12|y\.?\s*12|ม\.?\s*6)$/i.test(r.grade.trim())||r.withdrawNext==='YES';
+ const methods=exception?[{key:'เงินสด',th:'เงินสด (หักค่าเทอมค้างก่อน)',en:'Cash (arrears deducted first)'},{key:'หักค่าเทอมค้าง',th:'หักค่าเทอมค้าง',en:'Deduct outstanding tuition'}]:[{key:'ส่วนลดค่าเทอม',th:'ส่วนลดค่าเทอม',en:'Tuition discount'}];
+ const a=await modalForm(tr('ออกสิทธิประโยชน์','Issue benefit'),details(r)+kv(tr('มูลค่า','Amount'),Number(config.amount).toLocaleString()+' THB')+select(tr('วิธีรับสิทธิ์','Benefit method'),'method',methods,exception?'':'ส่วนลดค่าเทอม')+area(tr('หมายเหตุการเงิน','Finance note'),'note')+check(tr('ตรวจสอบสิทธิ์ครบถ้วนแล้ว ยืนยันการสร้าง PDF และส่งอีเมลจริง','Finance verified eligibility; confirm generation and actual email delivery'),'confirm'),{}, {confirmButtonText:tr('สร้างและส่งอีเมล','Generate & send')});
+ if(a.isConfirmed){const r2=await run(()=>call('issueVoucher',{...a.value,id:r.id,version:r.version}));if(r2){await Dialog.fire({icon:r2.status==='SENT'?'success':'warning',title:mailLabel(r2.status),text:r2.id});await loadRecords();}}
+}
+async function renderUsers(){
+ const rs=await run(()=>call('users'));if(!rs)return;records=rs;
+ $('#app').innerHTML=hero(L('users'),tr('กำหนดผู้มีสิทธิ์เข้าใช้งานระบบโรงเรียน','Manage authorised school staff'))+'<div class="card"><div class="row between mb-4"><h3>'+tr('ผู้ใช้งาน','Users')+'</h3>'+button(tr('+ เพิ่มผู้ใช้งาน','+ Add user'),'addUser','','gold')+'</div>'+table([tr('รหัสพนักงาน','Employee ID'),tr('อีเมล','Email'),tr('ชื่อ-นามสกุล','Name'),'Role',tr('สถานะ','Status'),tr('ดำเนินการ','Actions')],rs.map(r=>[esc(r.employeeId),esc(r.email),esc(r.first+' '+r.last),esc(r.role),pill(r.active),'<div class="row">'+button(tr('แก้ไข','Edit'),'editUser',r.email,'light sm')+(r.active==='YES'?button(tr('ระงับ','Deactivate'),'deleteUser',r.email,'danger sm'):'')+'</div>']))+'</div>';
+}
+async function userModal(r={}){
+ const roles=['SuperAdmin','Admin','AdminFinance'].map(key=>({key,th:key,en:key}));
+ const a=await modalForm(tr('ข้อมูลผู้ใช้งาน','User details'),'<div class="grid2">'+field(tr('รหัสพนักงาน','Employee ID'),'employeeId',r.employeeId||'','text','required')+field(tr('อีเมล','Email'),'email',r.email||'','email','required')+field(tr('ชื่อ','First name'),'first',r.first||'','text','required')+field(tr('นามสกุล','Surname'),'last',r.last||'','text','required')+select('Role','role',roles,r.role||'')+'</div>');
+ if(a.isConfirmed){const k=await run(()=>call('saveUser',{...a.value,original:r.email||''}));if(k)await renderUsers();}
+}
+const groupNames={grade:['ระดับชั้น','Grade'],apply:['สถานะการสมัคร','Application status'],enrol:['สถานะการมอบตัว','Enrolment status'],attend:['สถานะการเข้าเรียน','Attendance status'],studentActive:['สถานะนักเรียนที่มีสิทธิ์','Eligible student status'],config:['ค่าระบบโครงการ','Programme configuration']};
+async function renderSettings(){
+ const rs=await run(()=>call('settings'));if(!rs)return;records=rs;
+ opts={};config={};staffSettingsReady=true;rs.filter(x=>x.active==='YES').forEach(x=>{if(x.group==='config')config[x.key]=x.th;else(opts[x.group]||(opts[x.group]=[])).push(x);});
+ $('#app').innerHTML=hero(L('settings'),tr('กำหนดตัวเลือกภาษาไทย / อังกฤษ และช่วงเวลาโครงการ','Manage bilingual options and project dates'))+'<div class="card">'+button(tr('+ เพิ่มตัวเลือก','+ Add option'),'addSetting','','gold')+'<p class="muted mt-2">'+tr('ค่าหลักของ Workflow จะไม่สามารถปิดได้ เพื่อป้องกันเงื่อนไข Voucher ผิดพลาด','Core workflow states cannot be disabled.')+'</p></div>'+Object.entries(groupNames).map(([g,n])=>'<div class="card"><h3>'+tr(...n)+'</h3>'+table([tr('รหัส','Key'),tr('ไทย / ค่า','Thai / Value'),tr('อังกฤษ','English'),tr('สถานะ','Status'),tr('ดำเนินการ','Actions')],rs.filter(x=>x.group===g).map(r=>[esc(r.key),esc(r.th),esc(r.en),pill(r.active),'<div class="row">'+button(tr('แก้ไข','Edit'),'editSetting',JSON.stringify([r.group,r.key]),'light sm')+(r.group!=='config'&&r.active==='YES'?button(tr('ปิด','Disable'),'deleteSetting',JSON.stringify([r.group,r.key]),'danger sm'):'')+'</div>']))+'</div>').join('');
+}
+async function settingModal(r={}){
+ const groups=Object.entries(groupNames).filter(([k])=>k!=='config').map(([key,[th,en]])=>({key,th,en}));
+ const html=(r.group?kv(tr('กลุ่ม / รหัส','Group / Key'),r.group+' / '+r.key):select(tr('กลุ่ม','Group'),'group',groups))+field(r.group==='config'?tr('ค่า','Value'):tr('ข้อความภาษาไทย (รหัสที่บันทึก)','Thai label (stored value)'),'th',r.th||'','text','required '+(r.group&&r.group!=='config'?'readonly':''))+field(tr('ข้อความภาษาอังกฤษ / ค่า','English / Value'),'en',r.en||'','text','required')+check(tr('เปิดใช้งาน','Enabled'),'active',r.active!=='NO');
+ const a=await modalForm(tr('ตั้งค่า','Setting'),html);
+ if(a.isConfirmed){const p=a.value;const k=await run(()=>call('saveSetting',{...p,group:r.group||p.group,key:r.key||p.th}));if(k)await renderSettings();}
+}
+async function renderLogs(){
+ const rs=await run(()=>call('logs'));if(!rs)return;records=rs;
+ $('#app').innerHTML=hero(L('logs'),tr('ประวัติการใช้งานและการแก้ไขล่าสุด 1,000 รายการ','Latest 1,000 activity records'))+'<div class="card"><p class="muted mb-3">'+tr('รายการต้นฉบับไม่ถูกแก้ไขโดยตรง สามารถเพิ่มหมายเหตุหรือเก็บเข้าคลังได้','Original audit events are preserved; annotate or archive them.')+'</p>'+table([tr('เวลา','Time'),tr('ผู้ดำเนินการ','Actor'),tr('การกระทำ','Action'),tr('ข้อมูล','Entity'),tr('รายละเอียด','Detail'),tr('ดำเนินการ','Actions')],rs.map(r=>[esc(r.time),esc(r.actor),esc(r.action),esc(r.entity)+'<div class="subline">'+esc(r.entityId)+'</div>',esc(r.detail),'<div class="row">'+button(tr('เพิ่มหมายเหตุ','Annotate'),'annotate',r.id,'light sm')+button(tr('เก็บเข้าคลัง','Archive'),'archive',r.id,'danger sm')+'</div>']))+'</div>';
+}
+async function confirmAction(action,p,text,refresh){
+ const a=await Dialog.fire({icon:'warning',title:tr('ยืนยันการดำเนินการ','Confirm action'),text,showCancelButton:true,confirmButtonText:tr('ยืนยัน','Confirm'),cancelButtonText:tr('ยกเลิก','Cancel')});
+ if(a.isConfirmed){const k=await run(()=>call(action,p));if(k)await refresh();}
+}
+// Do not use form.id: an input named "id" shadows the DOM id property.
+// Never submit these forms through the browser: identifiers/DOB must stay out of URLs.
+let referralActionPending=false;
+function referralFormId(f){return f&&typeof f.getAttribute==='function'?f.getAttribute('id'):null;}
+function isReferralForm(f){return ['verifyForm','refForm'].includes(referralFormId(f));}
+async function submitReferralForm(f){
+ const id=referralFormId(f);
+ if(!isReferralForm(f)||busyCount||booting||referralActionPending)return;
+ const submitButton=f.querySelector('[data-act="'+(id==='verifyForm'?'verifyStudent':'reviewReferral')+'"]');
+ if(submitButton?.disabled)return;
+ if(typeof f.checkValidity==='function'){if(!f.checkValidity()){const invalid=f.querySelector(':invalid');await Dialog.fire({icon:'warning',title:tr('กรุณาตรวจสอบข้อมูล','Check your details'),text:invalid?.validationMessage||tr('กรุณากรอกข้อมูลให้ครบถ้วนและถูกต้อง','Please complete all required fields correctly.')});invalid?.focus();return;}}else if(!f.reportValidity())return;
+ referralActionPending=true;
+ if(submitButton)submitButton.disabled=true;
+ try{if(id==='verifyForm')await verifyForm(f);else await reviewForm(f);}
+ catch(err){console.error('Referral form',err);await Dialog.fire({icon:'error',title:tr('ไม่สามารถดำเนินการได้','Unable to continue'),text:err?.message||String(err)});}
+ finally{referralActionPending=false;if(submitButton)submitButton.disabled=false;if(MODE==='parent')updateParentNotice();}
+}
+// Capture native submit before any navigation (including Enter/requestSubmit).
+document.addEventListener('submit',e=>{if(isReferralForm(e.target)){e.preventDefault();void submitReferralForm(e.target);}},true);
+document.addEventListener('keydown',e=>{
+ if(e.key==='Enter'&&!e.isComposing&&e.target?.tagName==='INPUT'&&referralFormId(e.target.form)==='verifyForm'){
+  e.preventDefault();if(!e.repeat)void submitReferralForm(e.target.form);
+ }
+},true);
+document.addEventListener('change',e=>{if(referralFormId(e.target.form)==='refForm'&&e.target.name==='relation')changeRelation();});
+let searchTimer;
+document.addEventListener('input',e=>{if(e.target.id==='search'){filter=e.target.value;page=1;clearTimeout(searchTimer);searchTimer=setTimeout(()=>{let pos=e.target.selectionStart;renderRecords();$('#search').focus();$('#search').setSelectionRange(pos,pos);},220);}});
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('[data-act]');if(!b)return;const a=b.dataset.act,id=b.dataset.id||'';if(a==='sidebar'){setSidebar(!(isMobile()?mobileOpen:sidebarPinned));return;}if(a==='sidebarClose'){setSidebar(false);return;}if(busyCount||booting||pageLoading||referralActionPending)return;
+ const r=records.find(x=>x.id===id);
+ try{
+ if(a==='lang'){const saved=$('#refForm')?data($('#refForm')):$('#verifyForm')?data($('#verifyForm')):{};lang=lang==='th'?'en':'th';nave();if(!bootReady){await boot();return;}if(MODE==='parent')renderReferral('app',saved);else if(menu==='referral'){if($('#refForm')||$('#verifyForm')){renderReferralHome();restore($('#refForm')||$('#verifyForm'),saved);if(verified)toggleOther();}else{renderReferralHome();renderRecords();}}else await openMenu(menu);}
+ else if(a==='verifyStudent'||a==='reviewReferral'){e.preventDefault();await submitReferralForm(b.closest('form'));}
+ else if(a==='retry')await boot();
+ else if(a==='parentRetry')void loadParentSettings();
+ else if(a==='retryMenu')await openMenu(menu);
+ else if(a==='menu')await openMenu(id);
+ else if(a==='refresh')await renderDashboard(true);
+ else if(a==='createShared')await openMenu('referral');
+ else if(a==='newReferral'){verified=null;renderReferral('refBody');}
+ else if(a==='resetReferral'){verified=null;renderReferral(MODE==='parent'?'app':'refBody');}
+ else if(a==='referralList'||a==='refreshRecords'){await staffSettings();await loadRecords();}
+ else if(a==='voucherTab'){listMode=id;page=1;renderRecords();}
+ else if(a==='prev'){page=Math.max(1,page-1);renderRecords();}
+ else if(a==='next'){page++;renderRecords();}
+ else if(a==='view'&&r)await Dialog.fire({title:tr('รายละเอียด','Details'),html:details(r),width:740});
+ else if(a==='edit'&&r)await editRecord(r);
+ else if(a==='delete'&&r)await confirmAction('deleteReferral',{menu,id,version:r.version},tr('ลบรายการออกจากการใช้งาน (เก็บประวัติไว้)','Deactivate this referral (history retained)'),loadRecords);
+ else if(a==='issue'&&r)await issue(r);
+ else if(a==='previewVoucher'&&r){const exception=/^(year\s*12|y\.?\s*12|ม\.?\s*6)$/i.test(r.grade.trim())||r.withdrawNext==='YES';const p=await run(()=>call('previewVoucher',{id:r.id,method:exception?'เงินสด':'ส่วนลดค่าเทอม'}));if(p)downloadPDF(p);}
+ else if(a==='pdf'){const p=await run(()=>call('voucherPDF',{id}));if(p)downloadPDF(p);}
+ else if(a==='voidVoucher'||a==='reconcileVoucher'){const ans=await modalForm(a==='voidVoucher'?tr('ยกเลิก Voucher','Void voucher'):tr('ยืนยันผลหลังตรวจสอบ','Reconcile delivery'),area(tr('เหตุผล / ผลการตรวจสอบ (จำเป็น)','Reason / verification (required)'),'note'),{},{preConfirm:()=>{const p=data($('#modalForm'));if(!p.note.trim()){Dialog.showValidationMessage(tr('กรุณาระบุเหตุผล','Enter reason'));return false;}return p;}});if(ans.isConfirmed){const k=await run(()=>call('voucherChange',{id,note:ans.value.note,action:a==='voidVoucher'?'void':'reconcile'}));if(k)await loadRecords();}}
+ else if(a==='addUser')await userModal();
+ else if(a==='editUser')await userModal(records.find(x=>x.email===id));
+ else if(a==='deleteUser')await confirmAction('deleteUser',{email:id},tr('ระงับสิทธิ์บัญชีนี้','Deactivate this account'),renderUsers);
+ else if(a==='addSetting')await settingModal();
+ else if(a==='editSetting'||a==='deleteSetting'){const [g,k]=JSON.parse(id),s=records.find(x=>x.group===g&&x.key===k);if(a==='editSetting')await settingModal(s);else await confirmAction('deleteSetting',s,tr('ปิดตัวเลือกนี้','Disable this option'),renderSettings);}
+ else if(a==='annotate'){const answer=await modalForm(tr('เพิ่มหมายเหตุ','Annotate log'),area(tr('หมายเหตุ','Note'),'note'));if(answer.isConfirmed){const k=await run(()=>call('annotateLog',{id,note:answer.value.note}));if(k)await renderLogs();}}
+ else if(a==='archive')await confirmAction('archiveLog',{id},tr('เก็บเข้าคลังโดยไม่ลบต้นฉบับ','Archive without deleting the original'),renderLogs);
+ }catch(err){console.error(err);await Dialog.fire({icon:'error',text:err.message});}
+});
+const PORTAL_ORIGIN='https://adminektra.github.io';
+function startEmbedded(){
+ const topWindow=window.top;
+ if(topWindow===window){bootScreen(tr('กรุณาเปิดแบบฟอร์มจากเว็บไซต์โรงเรียน','Open the school website'),tr('โหมดฝังแบบฟอร์มสำหรับ GitHub Pages เท่านั้น','Embedded form requires GitHub Pages.'),true,false);return;}
+ const nonce=(window.crypto?.randomUUID?.()||String(Date.now())+'-'+Math.random());
+ let started=false,helloTimer=null,deadline=null;
+ const hello=()=>{if(!started)topWindow.postMessage({type:'sts:hello',nonce,version:UI_VERSION},PORTAL_ORIGIN);};
+ const receive=e=>{
+  if(e.origin!==PORTAL_ORIGIN||e.source!==topWindow||e.data?.type!=='sts:allow'||e.data?.nonce!==nonce||started)return;
+  started=true;clearInterval(helloTimer);clearTimeout(deadline);window.removeEventListener('message',receive);
+  void boot().catch(err=>console.error('Embedded boot',err));topWindow.postMessage({type:'sts:ready',nonce,version:UI_VERSION},PORTAL_ORIGIN);
+ };
+ window.addEventListener('message',receive);hello();helloTimer=setInterval(hello,500);
+ deadline=setTimeout(()=>{clearInterval(helloTimer);window.removeEventListener('message',receive);if(!started)bootScreen(tr('ไม่สามารถเปิดแบบฟอร์มที่ฝังไว้','Embedded form unavailable'),tr('กรุณาเปิดจาก GitHub Pages ของโรงเรียน','Open the school GitHub Pages site.'),false,false);},20000);
+}
+if(EMBED){startEmbedded();}else boot().catch(e=>{console.error('Startup',e);bootScreen('ไม่สามารถเริ่มระบบได้',e?.message||String(e),true,MODE==='staff');});
+</script>
+<script>
+// Nonessential resources are loaded after the application has had a chance to paint.
+// The built-in dialog still works if the CDN is unavailable. Sarabun loads asynchronously.
+setTimeout(function(){
+ var el=document.createElement('script');el.async=true;el.src='https://cdn.jsdelivr.net/npm/sweetalert2@11';document.head.appendChild(el);
+},1500);
+// Runs independently in case the main inline script cannot be evaluated.
+setTimeout(function(){var el=document.getElementById('initialLoading');if(el){el.innerHTML='<h3>ไม่สามารถเริ่มระบบได้ / Unable to start</h3><p class="boot-error">กรุณาเปิดจาก Web App /exec ตรวจสอบว่าใช้ Deployment ใหม่ล่าสุดและลองโหลดหน้าใหม่</p><button type="button" class="btn gold" onclick="window.location.reload()">โหลดใหม่ / Reload</button>'; }},55000);
+</script>
+</body>
+</html>
