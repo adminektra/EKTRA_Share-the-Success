@@ -5,7 +5,7 @@
 <title>SARASAS EKTRA SCHOOL | Share the Success</title>
 <link rel="icon" href="https://www.ektra.ac.th/wp-content/uploads/2026/03/logo.png">
 <link rel="preconnect" href="https://script.google.com">
-<script src="config.js?v=110"></script><script src="transport.js?v=110"></script>
+<script src="config.js?v=111"></script><script src="transport.js?v=111"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -72,6 +72,25 @@ header{position:sticky;top:0;z-index:40;background:#fff;color:var(--navy);border
 
 /* v1.8 — staff workflow: status columns, action buttons and structured dialogs. */
 .workflow-list .tbl{min-width:1040px}
+.workflow-list.voucher-list .tbl{min-width:1240px;table-layout:auto}
+.voucher-eligibility .tbl th:nth-child(3),.voucher-eligibility .tbl th:nth-child(4){min-width:150px}
+.voucher-eligibility .tbl th:nth-child(5){min-width:111px}
+.voucher-list .tbl .subline{overflow-wrap:anywhere;word-break:normal}
+.voucher-list .tbl .subline .voucher-phone{white-space:nowrap;display:block}
+.voucher-list .tbl th{white-space:normal;line-height:1.4}
+.voucher-list .tbl td{padding:12px 10px;vertical-align:top}
+.voucher-flow{display:grid;gap:5px;min-width:175px;padding:6px;border:1px solid #d9e5f0;background:#f5f8fc;border-radius:10px}
+.voucher-flow-row{display:grid;grid-template-columns:66px minmax(0,1fr);gap:6px;align-items:start;padding:5px 3px}
+.voucher-flow-row+.voucher-flow-row{border-top:1px solid #dce6ef}
+.voucher-flow-label{font-size:11px;color:#48637c;font-weight:700;padding-top:4px;line-height:1.4}
+.voucher-flow .workflow-state{min-width:0;gap:3px}
+.voucher-flow .workflow-state .pill{font-size:11px;white-space:normal;padding:4px 7px}
+.voucher-list .record-actions{display:grid;min-width:128px;gap:6px}
+.voucher-list .record-actions .btn{width:100%;white-space:normal}
+.voucher-action-note{font-size:11px;line-height:1.45;color:#79601c;background:#fff7df;border:1px solid #eed89a;border-radius:6px;padding:5px 7px}
+.voucher-checklist{display:grid;gap:7px;margin-top:8px}
+.voucher-check-item{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border:1px solid #dbe5f0;border-radius:8px;background:#fff}
+.voucher-check-item .pill{white-space:normal}
 .workflow-list .tbl th{background:#e7eff9;border-bottom:2px solid #c5d8ed}
 .workflow-list .tbl td{vertical-align:middle}
 .workflow-list .tbl tbody tr:nth-child(even){background:#f8fafc}
@@ -139,16 +158,16 @@ header{position:sticky;top:0;z-index:40;background:#fff;color:var(--navy);border
 <header><div class="header-inner"><div class="head"><div class="row" style="flex-wrap:nowrap;min-width:0"><button class="icon-btn" id="menuToggle" type="button" data-act="sidebar" aria-label="เปิดหรือซ่อนเมนู / Toggle menu" aria-expanded="false" aria-controls="sidebar" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="brand"><img decoding="async" src="https://www.ektra.ac.th/wp-content/uploads/2026/01/cropped-aw_EktraLogo_envelop-01-1.png" alt="Sarasas Ektra School"><div class="brandcopy"><small>Sarasas Ektra School</small><h1>Share the Success</h1></div></div></div><div class="row"><span id="identity" class="badgebox" hidden></span><button class="lang" type="button" data-act="lang">EN / ไทย</button></div></div></div></header>
 <div class="busy-bar" id="busyBar" role="status" aria-live="polite" hidden><span class="spinner" aria-hidden="true"></span><span id="busyText">กำลังดำเนินการ / Working...</span></div>
 <div class="app-frame">
- <aside id="sidebar" class="sidebar" hidden><div class="sidebar-inner"><div class="sidebar-top"><span id="workspaceLabel" class="sidebar-title">WORKSPACE</span><button class="icon-btn" type="button" data-act="sidebarClose" title="ซ่อนเมนู / Hide menu" aria-label="ซ่อนเมนู"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6M19 6l-6 6 6 6"/></svg></button></div><nav id="nav" aria-label="Main navigation" class="nav"></nav><div class="sidebar-foot"><strong>Share the Success</strong>School workspace · v1.10</div></div></aside>
+ <aside id="sidebar" class="sidebar" hidden><div class="sidebar-inner"><div class="sidebar-top"><span id="workspaceLabel" class="sidebar-title">WORKSPACE</span><button class="icon-btn" type="button" data-act="sidebarClose" title="ซ่อนเมนู / Hide menu" aria-label="ซ่อนเมนู"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6M19 6l-6 6 6 6"/></svg></button></div><nav id="nav" aria-label="Main navigation" class="nav"></nav><div class="sidebar-foot"><strong>Share the Success</strong>School workspace · v1.11</div></div></aside>
  <button class="overlay" type="button" data-act="sidebarClose" aria-label="ปิดเมนู / Close menu" tabindex="-1"></button>
  <div class="app-content"><main><div id="breadcrumb" class="breadcrumb"></div><div id="app" class="shell"><div class="card boot-card" id="initialLoading"><div class="boot-title"><span class="spinner" aria-hidden="true"></span><h3>กำลังเชื่อมต่อระบบ</h3></div><p class="muted">Connecting to Share the Success…</p><p class="muted mt-3">หากรอนานเกิน 45 วินาที โปรดลองเปิดใหม่ / If this takes over 45 seconds, reload the page.</p><a href="" class="btn light mt-3" target="_self">โหลดใหม่ / Reload</a></div></div></main>
- <footer><div class="footer-copy"><span>SARASAS EKTRA SCHOOL · Share the Success</span><span>Version 1.10</span></div></footer></div>
+ <footer><div class="footer-copy"><span>SARASAS EKTRA SCHOOL · Share the Success</span><span>Version 1.11</span></div></footer></div>
 </div>
 <noscript><div class="card">กรุณาเปิด JavaScript เพื่อใช้งานระบบ / JavaScript is required.</div></noscript>
 <script>
 'use strict';
 const MODE="parent", APP_URL="", EMBED=false;
-const UI_VERSION='1.10';
+const UI_VERSION='1.11';
 const UI_STARTED=Date.now();
 const $=s=>document.querySelector(s);
 let issuanceWindow=null;
@@ -401,16 +420,36 @@ const workflowCell=(value,group,date)=>'<div class="workflow-state">'+(value?pil
 const actionButton=(text,act,id,style,key)=>'<button type="button" class="btn sm action-'+style+'" data-act="'+esc(act)+'" data-id="'+esc(id)+'">'+icon(key)+esc(text)+'</button>';
 const workflowHeaders=()=>[tr('สมัครเรียน','Application'),tr('มอบตัว','Enrolment'),tr('เข้าเรียน','Attendance')];
 const workflowCells=r=>[workflowCell(r.apply,'apply',r.applyDate),workflowCell(r.enrol,'enrol',r.enrolDate),workflowCell(r.attend,'attend',r.attendDate)];
+const voucherFlow=r=>'<div class="voucher-flow">'+[
+ [tr('สมัครเรียน','Application'),r.apply,'apply',r.applyDate],
+ [tr('มอบตัว','Enrolment'),r.enrol,'enrol',r.enrolDate],
+ [tr('เข้าเรียน','Attendance'),r.attend,'attend',r.attendDate]
+ ].map(([label,value,group,date])=>'<div class="voucher-flow-row"><span class="voucher-flow-label">'+esc(label)+'</span>'+workflowCell(value,group,date)+'</div>').join('')+'</div>';
+
 function voucherWindowNote(w=issuanceWindow){
  const status=w?.state||'UNKNOWN';
  const labels={OPEN:tr('เปิดให้ออก Voucher','Issuance open'),BEFORE:tr('ยังไม่ถึงช่วงเวลาออก Voucher','Issuance has not started'),AFTER:tr('สิ้นสุดช่วงเวลาออก Voucher แล้ว','Issuance period ended'),TEST:tr('โหมดทดสอบ: ไม่ออก Voucher จริง','TEST MODE: Real issuance disabled'),INVALID:tr('ช่วงวันที่ออก Voucher ไม่ถูกต้อง กรุณาตรวจสอบการตั้งค่า','Invalid issuance dates; check system settings'),UNKNOWN:tr('ยังไม่ทราบช่วงเวลาออก Voucher กรุณารีเฟรช','Issuance period unavailable; refresh')};
  const dates=w?tr('วันที่ปัจจุบัน: ','Today: ')+w.asOf+' · '+tr('ช่วงออก Voucher: ','Issuance period: ')+(w.start||'—')+' – '+(w.end||'—'):'';
  return '<div class="workflow-note voucher-window '+(w?.open?'voucher-open':'voucher-closed')+'">'+icon(w?.open?'check':'status')+'<div><strong>'+esc(labels[status]||labels.UNKNOWN)+'</strong>'+(dates?'<div>'+esc(dates)+'</div>':'')+(!w?.open?'<div>'+esc(tr('ยังดูข้อมูลและดาวน์โหลดตัวอย่าง PDF ได้ตามปกติ','Viewing records and downloading PDF previews remain available.'))+'</div>':'')+'</div></div>';
 }
+const voucherCheckLabels={
+ active:['รายการยังใช้งาน','Active record'],testRecord:['ไม่ใช่รายการทดสอบ','Not a test record'],
+ apply:['สมัครเรียนแล้วและมีวันที่','Application completed, date recorded'],enrol:['มอบตัวแล้วและมีวันที่','Enrolment completed, date recorded'],
+ attend:['เข้าเรียนครบเทอมและมีวันที่','Full-term attendance completed, date recorded'],
+ confirmedReferrer:['ยืนยันชื่อผู้แนะนำจากใบสมัคร','Referrer confirmed against application'],
+ eligibleApplicant:['ตรวจสอบคุณสมบัตินักเรียนใหม่','New applicant eligibility verified'],
+ eligibleReferrer:['ตรวจสอบคุณสมบัติผู้แนะนำ','Referrer eligibility verified'],
+ paidFull:['ชำระค่าเทอมครบและมีวันที่','Tuition paid in full, date recorded']
+};
+function voucherChecklist(r){
+ const checks=Array.isArray(r.voucherChecks)?r.voucherChecks:[];
+ const rows=checks.map(([k,ok])=>'<div class="voucher-check-item"><span>'+esc(voucherCheckLabels[k]?tr(...voucherCheckLabels[k]):k)+'</span><span class="pill '+(ok?'green':'yellow')+'">'+esc(ok?tr('ครบแล้ว','Complete'):tr('ยังไม่ครบ','Pending'))+'</span></div>').join('');
+ return actionCard('teal','check',tr('ตรวจสอบเงื่อนไขก่อนออก Voucher','Issuance checklist'),'<div class="voucher-checklist">'+(rows||'<span class="muted">'+esc(tr('กรุณารีเฟรชเพื่อโหลดผลตรวจสอบ','Refresh to load checks'))+'</span>')+'</div>');
+}
 function issueAction(r,issued){
- if(!can('voucher','C')||!r.eligible||issued)return '';
- if(issuanceWindow?.open)return actionButton(tr('ออก Voucher','Issue voucher'),'issue',r.id,'issue','voucher');
- return '<button type="button" class="btn sm action-issue" disabled aria-disabled="true" title="'+esc(tr('ยังไม่เปิดให้ออก Voucher จริง','Real issuance is not currently available'))+'">'+icon('voucher')+esc(tr('ออก Voucher','Issue voucher'))+'</button>';
+ if(!can('voucher','C'))return '';
+ const reason=issued?tr('มีรายการ Voucher แล้ว','Voucher already recorded'):!r.eligible?tr('ยังไม่ครบเงื่อนไข — ดูรายละเอียด','Pending checks — view details'):!issuanceWindow?.open?tr('ยังไม่เปิดให้ออกจริง — ดูรายละเอียด','Issuance closed — view details'):'';
+ return actionButton(tr('ดำเนินการ','Manage voucher'),'issue',r.id,'issue','voucher')+(reason?'<div class="voucher-action-note">'+esc(reason)+'</div>':'');
 }
 const withdrawalLabel=value=>value==='YES'?tr('แจ้งลาออก','Withdrawal requested'):value==='NO'?tr('ไม่แจ้งลาออก','No withdrawal requested'):tr('ไม่พบข้อมูล','Unavailable');
 const withdrawalCell=value=>'<span class="pill '+(value==='YES'?'yellow':value==='NO'?'green':'')+'">'+esc(withdrawalLabel(value))+'</span>';
@@ -432,7 +471,7 @@ function renderRecords(){
  const vs=vouchers.filter(r=>Object.values(r).join(' ').toLowerCase().includes(filter.toLowerCase()));
  const chosen=v&&listMode==='vouchers'?vs:rows;
  const pages=Math.max(1,Math.ceil(chosen.length/20));page=Math.min(page,pages);const slice=chosen.slice((page-1)*20,page*20);
- let t='<div class="card workflow-list"><div class="row between mb-4"><h3 style="margin:0">'+(v?tr('ตรวจสอบสิทธิ์และออก Voucher','Eligibility and issuance'):tr('รายการทั้งหมด','All records'))+'</h3>'+button(tr('↻ รีเฟรช','↻ Refresh'),'refreshRecords','','light sm')+'</div>';
+ let t='<div class="card workflow-list'+(v?' voucher-list'+(listMode==='vouchers'?' voucher-history':' voucher-eligibility'):'')+'"><div class="row between mb-4"><h3 style="margin:0">'+(v?tr('ตรวจสอบสิทธิ์และออก Voucher','Eligibility and issuance'):tr('รายการทั้งหมด','All records'))+'</h3>'+button(tr('↻ รีเฟรช','↻ Refresh'),'refreshRecords','','light sm')+'</div>';
  if(!v&&!ref&&can(menu,'C'))t+='<div class="row mb-3">'+button(tr('+ เพิ่มรายการแนะนำ','+ New referral'),'createShared','','gold')+'</div>';
  if(v)t+='<div class="row mb-3">'+button(tr('รายการตรวจสอบสิทธิ์','Eligibility records'),'voucherTab','records',listMode==='records'?'gold':'light')+button(tr('ประวัติ Voucher','Voucher history'),'voucherTab','vouchers',listMode==='vouchers'?'gold':'light')+'</div>';
  if(menu==='status'||(v&&listMode!=='vouchers'))t+='<div class="workflow-note">'+icon('status')+esc(menu==='status'?tr('แสดงเฉพาะรายการที่สมัครเรียนแล้ว','Showing applicants with completed applications'):tr('แสดงเฉพาะรายการที่สมัครเรียนแล้ว · มอบตัวแล้ว · เข้าเรียนครบเทอม','Showing applicants with application, enrolment and full-term attendance completed'))+'</div>';
@@ -440,15 +479,15 @@ function renderRecords(){
  if(v&&listMode==='vouchers')t+='<div class="workflow-note">'+icon('logs')+esc(tr('ประวัติ Voucher ทั้งหมด · สถานะนักเรียนอ้างอิงจากข้อมูลปัจจุบัน','All voucher history · student statuses reflect the current linked record'))+'</div>';
  t+='<div class="row mb-3"><input class="search" id="search" placeholder="'+esc(tr('ค้นหารหัส ชื่อ สถานะ...','Search ID, name, status...'))+'" value="'+esc(filter)+'"><span class="muted">'+chosen.length+' '+tr('รายการ','records')+'</span></div>';
  if(v&&listMode==='vouchers'){
- t+=table([tr('เลข Voucher','Voucher ID'),tr('ผู้รับ','Recipient'),tr('นักเรียนใหม่','Applicant'),...workflowHeaders(),tr('แจ้งลาออกปีหน้า','Withdrawal next year'),tr('มูลค่า','Amount'),tr('ประเภท Voucher','Voucher method'),tr('สถานะ','Status'),tr('วันที่ส่ง','Sent date'),tr('ดำเนินการ','Actions')],slice.map(r=>[esc(r.id),esc(r.recipient),esc(r.applicant),...workflowCells(r),withdrawalCell(r.withdrawNext),esc(Number(r.amount).toLocaleString()+' THB'),esc(voucherMethodLabel(r.method)),pill(r.status),esc(r.sentAt||'—'),'<div class="record-actions">'+actionButton(tr('ดูข้อมูล','View'),'viewVoucherHistory',r.id,'view','view')+(r.fileId?actionButton('PDF','pdf',r.id,'preview','pdf'):'')+(r.status!=='VOID'&&can('voucher','D')?actionButton(tr('ยกเลิก','Void'),'voidVoucher',r.id,'delete','delete'):'')+(['SENDING','MAIL_UNCERTAIN','PROCESSING','GEN_FAILED'].includes(r.status)&&can('voucher','U')?actionButton(tr('ยืนยันผล','Reconcile'),'reconcileVoucher',r.id,'edit','check'):'')+'</div>']));
+ t+=table([tr('เลข Voucher','Voucher ID'),tr('ผู้รับ','Recipient'),tr('นักเรียนใหม่','Applicant'),tr('สถานะผู้สมัครเรียน','Applicant status'),tr('แจ้งลาออกปีหน้า','Withdrawal next year'),tr('มูลค่า','Amount'),tr('ประเภท Voucher','Voucher method'),tr('สถานะ','Status'),tr('วันที่ส่ง','Sent date'),tr('ดำเนินการ','Actions')],slice.map(r=>[esc(r.id),esc(r.recipient),esc(r.applicant),voucherFlow(r),withdrawalCell(r.withdrawNext),esc(Number(r.amount).toLocaleString()+' THB'),esc(voucherMethodLabel(r.method)),pill(r.status),esc(r.sentAt||'—'),'<div class="record-actions">'+actionButton(tr('ดูข้อมูล','View'),'viewVoucherHistory',r.id,'view','view')+(r.fileId?actionButton('PDF','pdf',r.id,'preview','pdf'):'')+(r.status!=='VOID'&&can('voucher','D')?actionButton(tr('ยกเลิก','Void'),'voidVoucher',r.id,'delete','delete'):'')+(['SENDING','MAIL_UNCERTAIN','PROCESSING','GEN_FAILED'].includes(r.status)&&can('voucher','U')?actionButton(tr('ยืนยันผล','Reconcile'),'reconcileVoucher',r.id,'edit','check'):'')+'</div>']));
  }else{
  const hdr=[tr('ลำดับ','No.'),tr('วันที่กรอก','Submitted'),tr('นักเรียนผู้แนะนำ','Referring student'),tr('ผู้แนะนำ','Referrer'),tr('นักเรียนใหม่','Applicant')];
- hdr.push(...workflowHeaders());
+ hdr.push(...(v?[tr('สถานะผู้สมัครเรียน','Applicant status')]:workflowHeaders()));
  if(v)hdr.push(tr('แจ้งลาออกปีหน้า','Withdrawal next year'),tr('ประเภท Voucher','Voucher method'),tr('สิทธิ์ / Voucher','Eligibility / Voucher'));
  hdr.push(tr('ดำเนินการ','Actions'));
  t+=table(hdr,slice.map(r=>{
- const ret=[esc(r.seq)+(r.testRecord==='YES'?'<div class="pill yellow">TEST</div>':''),esc(r.created),'<strong>'+esc(r.studentId+' · '+(lang==='th'?r.studentTH:r.studentEN||r.studentTH))+'</strong><div class="subline">'+esc(r.grade+' / '+r.room)+'</div>',esc(r.refFirst+' '+r.refLast)+'<div class="subline">'+esc(r.phone)+'<br>'+esc(r.email)+'</div>',esc(r.applicant)+'<div class="subline">'+esc(r.targetGrade)+'</div>'];
- ret.push(...workflowCells(r));
+ const ret=[esc(r.seq)+(r.testRecord==='YES'?'<div class="pill yellow">TEST</div>':''),esc(r.created),'<strong>'+esc(r.studentId+' · '+(lang==='th'?r.studentTH:r.studentEN||r.studentTH))+'</strong><div class="subline">'+esc(r.grade+' / '+r.room)+'</div>',esc(r.refFirst+' '+r.refLast)+'<div class="subline"><span class="voucher-phone">'+esc(r.phone)+'</span>'+esc(r.email)+'</div>',esc(r.applicant)+'<div class="subline">'+esc(r.targetGrade)+'</div>'];
+ ret.push(...(v?[voucherFlow(r)]:workflowCells(r)));
  const issued=voucherRecorded(r);
  if(v)ret.push(withdrawalCell(r.withdrawNext),voucherMethodCell(issued),issued?pill(issued.status):r.eligible?'<span class="pill green">'+tr('ผ่านเกณฑ์','Eligible')+'</span>':'<span class="pill yellow">'+tr('ยังไม่ครบเงื่อนไข','Not eligible')+'</span>');
  ret.push('<div class="record-actions">'+actionButton(tr('ดูข้อมูล','View'),'view',r.id,'view','view')+(v?(actionButton(tr('ตัวอย่าง PDF','PDF preview'),'previewVoucher',r.id,'preview','pdf')+issueAction(r,issued)):(can(menu,'U')?actionButton(tr('ดำเนินการ','Edit'),'edit',r.id,'edit','edit'):'')+(can(menu,'D')?actionButton(tr('ลบ','Delete'),'delete',r.id,'delete','delete'):'') )+'</div>');return ret;
@@ -539,11 +578,16 @@ async function editRecord(r){
 }
 function downloadPDF(p){const bytes=Uint8Array.from(atob(p.data),c=>c.charCodeAt(0));const url=URL.createObjectURL(new Blob([bytes],{type:'application/pdf'}));const link=document.createElement('a');link.href=url;link.download=p.name;link.click();setTimeout(()=>URL.revokeObjectURL(url),3000);}
 async function issue(r){
- if(!can('voucher','C')||!issuanceWindow?.open){await Dialog.fire({icon:'warning',title:tr('ยังไม่สามารถออก Voucher ได้','Issuance unavailable'),html:voucherWindowNote()});return;}
+ if(!can('voucher','C'))return;
+ const existing=voucherRecorded(r);
+ if(existing||!r.eligible||!issuanceWindow?.open){
+  const reason=existing?tr('มีรายการ Voucher แล้ว กรุณาตรวจสอบประวัติ Voucher','A voucher is already recorded; check voucher history'):!r.eligible?tr('ยังไม่ครบเงื่อนไขการออก Voucher โปรดตรวจสอบรายการด้านล่าง','Eligibility requirements are not complete; review the checklist'):tr('ยังไม่อยู่ในช่วงออก Voucher จริง','Issuance is not currently open');
+  await Dialog.fire({title:tr('ดำเนินการ Voucher','Manage voucher'),html:actionCard('gold','voucher',tr('สถานะการออก Voucher','Issuance status'),'<p>'+esc(reason)+'</p>')+voucherWindowNote()+voucherChecklist(r)+details(r),width:880,customClass:{popup:'action-shell'},confirmButtonText:tr('ปิด','Close')});return;
+ }
  const exception=/^(year\s*12|y\.?\s*12|ม\.?\s*6)$/i.test(r.grade.trim())||r.withdrawNext==='YES';
  const methods=exception?[{key:'เงินสด',th:'เงินสด (หักค่าเทอมค้างก่อน)',en:'Cash (arrears deducted first)'},{key:'หักค่าเทอมค้าง',th:'หักค่าเทอมค้าง',en:'Deduct outstanding tuition'}]:[{key:'ส่วนลดค่าเทอม',th:'ส่วนลดค่าเทอม',en:'Tuition discount'}];
  const voucherFields='<div class="record-editor">'+actionCard('gold','voucher',tr('1. รายละเอียดสิทธิประโยชน์','1. Benefit details'),'<div class="amount-box"><div class="label">'+esc(tr('มูลค่า','Amount'))+'</div><strong>'+esc(Number(config.amount).toLocaleString()+' THB')+'</strong></div>'+select(tr('วิธีรับสิทธิ์','Benefit method'),'method',methods,exception?'':'ส่วนลดค่าเทอม')+area(tr('หมายเหตุการเงิน','Finance note'),'note'))+actionCard('teal','check',tr('2. ยืนยันการออก Voucher','2. Confirm issuance'),check(tr('ตรวจสอบสิทธิ์ครบถ้วนแล้ว ยืนยันการสร้าง PDF และส่งอีเมลจริง','Finance verified eligibility; confirm generation and actual email delivery'),'confirm'))+'</div>';
- const a=await modalForm(tr('ออกสิทธิประโยชน์','Issue benefit'),details(r)+voucherWindowNote()+voucherFields,{}, {width:880,customClass:{popup:'action-shell'},focusConfirm:false,confirmButtonText:tr('สร้างและส่งอีเมล','Generate & send')});
+ const a=await modalForm(tr('ออกสิทธิประโยชน์','Issue benefit'),details(r)+voucherWindowNote()+voucherChecklist(r)+voucherFields,{}, {width:880,customClass:{popup:'action-shell'},focusConfirm:false,confirmButtonText:tr('สร้างและส่งอีเมล','Generate & send')});
  if(a.isConfirmed){const r2=await run(()=>call('issueVoucher',{...a.value,id:r.id,version:r.version}));if(r2){await Dialog.fire({icon:r2.status==='SENT'?'success':'warning',title:mailLabel(r2.status),text:r2.id});await loadRecords();}}
 }
 async function renderUsers(){
