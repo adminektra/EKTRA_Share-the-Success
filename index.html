@@ -5,7 +5,7 @@
 <title>SARASAS EKTRA SCHOOL | Share the Success</title>
 <link rel="icon" href="https://www.ektra.ac.th/wp-content/uploads/2026/03/logo.png">
 <link rel="preconnect" href="https://script.google.com">
-<script src="config.js?v=18"></script><script src="transport.js?v=18"></script>
+<script src="config.js?v=191"></script><script src="transport.js?v=191"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
@@ -106,7 +106,7 @@ header{position:sticky;top:0;z-index:40;background:#fff;color:var(--navy);border
 .record-banner{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:14px 16px;border:1px solid #cad9eb;border-left:5px solid #e6b944;background:linear-gradient(105deg,#fff,#f0f6ff);border-radius:12px}
 .record-banner strong{font-size:18px;color:#173959}
 .record-banner small{display:block;color:#536981;font-size:12px}
-.summary-disclosure{background:#fff;border:1px solid #d8e4f1;border-radius:10px;padding:9px 12px}.summary-disclosure summary{cursor:pointer;font-size:13px;font-weight:700;color:#2b5987}.summary-disclosure summary .ico{display:inline-block;width:17px;height:17px;vertical-align:middle;margin-right:6px}.summary-disclosure[open] .record-summary-grid{margin-top:12px}.record-summary-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.record-summary-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .record-summary-grid .review-card{margin:0;min-width:0}
 .record-summary-grid .review-card.applicant{grid-column:1/-1}
 .record-summary .review-table th{width:42%}
@@ -139,16 +139,16 @@ header{position:sticky;top:0;z-index:40;background:#fff;color:var(--navy);border
 <header><div class="header-inner"><div class="head"><div class="row" style="flex-wrap:nowrap;min-width:0"><button class="icon-btn" id="menuToggle" type="button" data-act="sidebar" aria-label="เปิดหรือซ่อนเมนู / Toggle menu" aria-expanded="false" aria-controls="sidebar" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button><div class="brand"><img decoding="async" src="https://www.ektra.ac.th/wp-content/uploads/2026/01/cropped-aw_EktraLogo_envelop-01-1.png" alt="Sarasas Ektra School"><div class="brandcopy"><small>Sarasas Ektra School</small><h1>Share the Success</h1></div></div></div><div class="row"><span id="identity" class="badgebox" hidden></span><button class="lang" type="button" data-act="lang">EN / ไทย</button></div></div></div></header>
 <div class="busy-bar" id="busyBar" role="status" aria-live="polite" hidden><span class="spinner" aria-hidden="true"></span><span id="busyText">กำลังดำเนินการ / Working...</span></div>
 <div class="app-frame">
- <aside id="sidebar" class="sidebar" hidden><div class="sidebar-inner"><div class="sidebar-top"><span id="workspaceLabel" class="sidebar-title">WORKSPACE</span><button class="icon-btn" type="button" data-act="sidebarClose" title="ซ่อนเมนู / Hide menu" aria-label="ซ่อนเมนู"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6M19 6l-6 6 6 6"/></svg></button></div><nav id="nav" aria-label="Main navigation" class="nav"></nav><div class="sidebar-foot"><strong>Share the Success</strong>School workspace · v1.8</div></div></aside>
+ <aside id="sidebar" class="sidebar" hidden><div class="sidebar-inner"><div class="sidebar-top"><span id="workspaceLabel" class="sidebar-title">WORKSPACE</span><button class="icon-btn" type="button" data-act="sidebarClose" title="ซ่อนเมนู / Hide menu" aria-label="ซ่อนเมนู"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6M19 6l-6 6 6 6"/></svg></button></div><nav id="nav" aria-label="Main navigation" class="nav"></nav><div class="sidebar-foot"><strong>Share the Success</strong>School workspace · v1.9.1</div></div></aside>
  <button class="overlay" type="button" data-act="sidebarClose" aria-label="ปิดเมนู / Close menu" tabindex="-1"></button>
  <div class="app-content"><main><div id="breadcrumb" class="breadcrumb"></div><div id="app" class="shell"><div class="card boot-card" id="initialLoading"><div class="boot-title"><span class="spinner" aria-hidden="true"></span><h3>กำลังเชื่อมต่อระบบ</h3></div><p class="muted">Connecting to Share the Success…</p><p class="muted mt-3">หากรอนานเกิน 45 วินาที โปรดลองเปิดใหม่ / If this takes over 45 seconds, reload the page.</p><a href="" class="btn light mt-3" target="_self">โหลดใหม่ / Reload</a></div></div></main>
- <footer><div class="footer-copy"><span>SARASAS EKTRA SCHOOL · Share the Success</span><span>Version 1.8</span></div></footer></div>
+ <footer><div class="footer-copy"><span>SARASAS EKTRA SCHOOL · Share the Success</span><span>Version 1.9.1</span></div></footer></div>
 </div>
 <noscript><div class="card">กรุณาเปิด JavaScript เพื่อใช้งานระบบ / JavaScript is required.</div></noscript>
 <script>
 'use strict';
 const MODE="parent", APP_URL="", EMBED=false;
-const UI_VERSION='1.8';
+const UI_VERSION='1.9.1';
 const UI_STARTED=Date.now();
 const $=s=>document.querySelector(s);
 let lang='th', user=null, rights={}, opts={}, config={}, menu=MODE==='parent'?'referral':'dashboard', records=[], vouchers=[], chart=null, verified=null, parentOpen=true, page=1, filter='', listMode='records', busyCount=0, lastError='', booting=false, bootReady=false, pageLoading=false;
@@ -156,7 +156,7 @@ let parentState='idle', parentRequest=0, staffSettingsReady=false, staffSettings
 const tr=(th,en)=>lang==='th'?th:en;
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const labels={
- dashboard:['Dashboard','Dashboard'],referral:['แนะนำนักเรียน','Refer a student'],admission:['บันทึกผู้สมัครเรียนใหม่','Applications'],status:['บันทึกสถานะผู้สมัครเรียนใหม่','Enrolment & attendance'],voucher:['Tuition Gift Voucher','Tuition Gift Voucher'],users:['จัดการข้อมูลผู้ใช้งาน','Users'],settings:['ตั้งค่าระบบ','Settings'],logs:['Log Activity','Activity log']
+ dashboard:['Dashboard','Dashboard'],referral:['แนะนำนักเรียน','Refer a student'],admission:['บันทึกผู้สมัครเรียนใหม่','Applications'],status:['บันทึกสถานะผู้สมัครเรียนใหม่','Enrolment & attendance'],voucher:['Tuition Fee Voucher','Tuition Fee Voucher'],users:['จัดการข้อมูลผู้ใช้งาน','Users'],settings:['ตั้งค่าระบบ','Settings'],logs:['Log Activity','Activity log']
 };
 const L=k=>tr(...(labels[k]||[k,k]));
 const can=(m,a)=>(rights[m]||'').includes(a);
@@ -431,36 +431,81 @@ function renderRecords(){
  $('#'+target).innerHTML=(ref?'':hero(L(menu),v?tr('ตรวจสอบเงื่อนไขก่อนส่งมอบสิทธิประโยชน์','Verify eligibility before awarding benefits'):tr('ติดตามและอัปเดตข้อมูลนักเรียนใหม่','Track and update new applicants')))+t;
 }
 const actionCard=(tone,key,title,body)=>'<section class="action-card '+tone+'"><h3>'+icon(key)+esc(title)+'</h3><div class="action-body">'+body+'</div></section>';
-function details(r,compact=false){
+function details(r){
  const statuses=[['admission','apply',tr('สมัครเรียน','Application'),r.apply,r.applyDate],['status','enrol',tr('มอบตัว','Enrolment'),r.enrol,r.enrolDate],['status','attend',tr('เข้าเรียน','Attendance'),r.attend,r.attendDate]];
- return '<div class="record-summary"><div class="record-banner"><div><small>'+esc(tr('นักเรียนใหม่ที่แนะนำ','New applicant'))+'</small><strong>'+esc(r.applicant||'—')+'</strong><small>'+esc(r.targetGrade||'—')+'</small></div><div><small>'+esc(tr('ลำดับที่','Referral no.'))+'</small><strong>#'+esc(r.seq||'—')+'</strong>'+(r.testRecord==='YES'?' <span class="pill yellow">TEST</span>':'')+'</div></div>'+
+ return '<div class="record-summary"><div class="record-summary-grid">'+
+ reviewCard('student','referral',tr('ข้อมูลนักเรียนผู้แนะนำ','Referring student'),[[tr('รหัสนักเรียน','Student ID'),r.studentId],[tr('ชื่อ นามสกุล (TH)','Full name (TH)'),r.studentTH],[tr('ชื่อ นามสกุล (EN)','Full name (EN)'),r.studentEN],[tr('ชั้น / ห้อง','Grade / Room'),[r.grade,r.room].filter(Boolean).join(' / ')]])+
+ reviewCard('referrer','users',tr('ข้อมูลผู้แนะนำ','Referrer'),[[tr('ชื่อ นามสกุล','Name'),[r.refFirst,r.refLast].filter(Boolean).join(' ')],[tr('เบอร์โทร','Phone'),r.phone],[tr('อีเมล','Email'),r.email],[tr('อีเมลยืนยัน','Confirmation email'),mailLabel(r.confirmMail)]])+'</div>'+
+ '<div class="record-banner"><div><small>'+esc(tr('นักเรียนใหม่ที่แนะนำ','New applicant'))+'</small><strong>'+esc(r.applicant||'—')+'</strong><small>'+esc(r.targetGrade||'—')+'</small></div><div><small>'+esc(tr('ลำดับที่','Referral no.'))+'</small><strong>#'+esc(r.seq||'—')+'</strong>'+(r.testRecord==='YES'?' <span class="pill yellow">TEST</span>':'')+'</div></div>'+
  '<div class="workflow-steps">'+statuses.map(([k,g,l,v,d])=>'<div class="workflow-stage"><div class="stage-label">'+icon(k)+esc(l)+'</div>'+workflowCell(v,g,d)+'</div>').join('')+'</div>'+
- (compact?'<details class="summary-disclosure"><summary>'+icon('view')+esc(tr('ดูข้อมูลนักเรียน ผู้แนะนำ และหมายเหตุ','View student, referrer and notes'))+'</summary>':'')+'<div class="record-summary-grid">'+reviewCard('student','referral',tr('ข้อมูลนักเรียนผู้แนะนำ','Referring student'),[[tr('รหัสนักเรียน','Student ID'),r.studentId],[tr('ชื่อ นามสกุล (TH)','Full name (TH)'),r.studentTH],[tr('ชื่อ นามสกุล (EN)','Full name (EN)'),r.studentEN],[tr('ชั้น / ห้อง','Grade / Room'),[r.grade,r.room].filter(Boolean).join(' / ')]])+
- reviewCard('referrer','users',tr('ข้อมูลผู้แนะนำ','Referrer'),[[tr('ชื่อ นามสกุล','Name'),[r.refFirst,r.refLast].filter(Boolean).join(' ')],[tr('เบอร์โทร','Phone'),r.phone],[tr('อีเมล','Email'),r.email],[tr('อีเมลยืนยัน','Confirmation email'),mailLabel(r.confirmMail)]])+
- reviewCard('applicant','admission',tr('ข้อมูลนักเรียนใหม่และหมายเหตุ','Applicant & notes'),[[tr('นักเรียนใหม่','Applicant'),r.applicant],[tr('ระดับชั้น','Target grade'),r.targetGrade],[tr('หมายเหตุการสมัคร','Application note'),r.applyNote],[tr('หมายเหตุการมอบตัว','Enrolment note'),r.enrolNote],[tr('หมายเหตุการเข้าเรียน','Attendance note'),r.attendNote],[tr('ชำระค่าเทอมครบ','Fully paid'),(r.paidFull==='YES'?tr('ครบแล้ว','Paid'):tr('ยังไม่ยืนยัน','Not confirmed'))+(r.paidDate?' · '+r.paidDate:'')]])+'</div>'+(compact?'</details>':'')+'</div>';
+ reviewCard('applicant','admission',tr('ข้อมูลนักเรียนใหม่และหมายเหตุ','Applicant & notes'),[[tr('นักเรียนใหม่','Applicant'),r.applicant],[tr('ระดับชั้น','Target grade'),r.targetGrade],[tr('หมายเหตุการสมัคร','Application note'),r.applyNote],[tr('หมายเหตุการมอบตัว','Enrolment note'),r.enrolNote],[tr('หมายเหตุการเข้าเรียน','Attendance note'),r.attendNote],[tr('ชำระค่าเทอมครบ','Fully paid'),(r.paidFull==='YES'?tr('ครบแล้ว','Paid'):tr('ยังไม่ยืนยัน','Not confirmed'))+(r.paidDate?' · '+r.paidDate:'')]])+'</div>';
 }
 async function modalForm(title,html,initial={},extra={}){
  return Dialog.fire({title,html:'<form id="modalForm" method="post" target="_self" onsubmit="return false;">'+html+'</form>',width:780,showCancelButton:true,confirmButtonText:tr('บันทึก','Save'),cancelButtonText:tr('ยกเลิก','Cancel'),didOpen:()=>restore($('#modalForm'),initial),preConfirm:()=>{let f=$('#modalForm');if(!f.reportValidity()){Dialog.showValidationMessage(tr('กรุณาตรวจสอบข้อมูล','Please check the fields'));return false;}return data(f);},...extra});
+}
+const dateLabels={applyDate:['วันที่สมัครเรียน','Application date'],enrolDate:['วันที่มอบตัว','Enrolment date'],attendDate:['วันที่เข้าเรียน','Attendance date'],paidDate:['วันที่ชำระค่าเทอมครบถ้วน','Full payment date']};
+function datePolicyNote(){
+ const date=today(),mode=config.testMode;
+ const text=mode==='YES'?tr('โหมดทดสอบ: อนุญาตวันที่ในอนาคต แต่ยังตรวจลำดับวันที่ (ใช้รายการทดสอบเท่านั้น)','TEST MODE: Future dates allowed, but chronological order is still checked. Use test records only.'):mode==='NO'?tr('โหมดใช้งานจริง: วันที่ต้องไม่เกินวันนี้ ('+date+')','LIVE MODE: Dates must not be later than today ('+date+').'):tr('ระบบจะตรวจสอบวันที่ตามโหมดที่ตั้งค่าไว้','Dates will be checked according to the configured mode.');
+ return '<div class="workflow-note date-reference">'+icon('status')+esc(text)+'</div>';
 }
 function editFields(r,menu){
  let html='<div class="record-editor"><p class="edit-caption">'+esc(tr('กรอกหรือแก้ไขเฉพาะข้อมูลในส่วนที่เกี่ยวข้อง แล้วกดบันทึก','Update the relevant fields below, then save.'))+'</p>';
  if(menu==='referral')html+=actionCard('teal','users',tr('แก้ไขข้อมูลการแนะนำ','Edit referral'),'<div class="grid2">'+select(tr('ผู้แนะนำ','Relationship'),'relation',rels,r.relation)+field(tr('ความสัมพันธ์อื่นๆ','Other relationship'),'otherRelation',r.otherRelation)+field(tr('ชื่อ','First name'),'refFirst',r.refFirst,'text','required')+field(tr('นามสกุล','Surname'),'refLast',r.refLast,'text','required')+field(tr('โทรศัพท์','Phone'),'phone',r.phone,'tel','required pattern="[0-9]{10}"')+field(tr('อีเมล','Email'),'email',r.email,'email','required')+field(tr('นักเรียนใหม่','Applicant'),'applicant',r.applicant,'text','required')+select(tr('ระดับชั้น','Grade'),'targetGrade',opt('grade'),r.targetGrade)+'</div>');
  if(menu==='admission'){
+  html+=datePolicyNote();
   html+=actionCard('teal','users',tr('1. ข้อมูลสำหรับติดต่อ','1. Contact information'),'<div class="grid2">'+field(tr('เบอร์โทร','Phone'),'phone',r.phone,'tel','required pattern="[0-9]{10}"')+field(tr('อีเมล','Email'),'email',r.email,'email','required')+'</div>');
   html+=actionCard('','admission',tr('2. สถานะการสมัครเรียน','2. Application status'),'<div class="grid2">'+select(tr('สถานะการสมัคร','Application status'),'apply',opt('apply'),r.apply)+field(tr('วันที่สถานะ','Status date'),'applyDate',r.applyDate,'date')+'</div>'+area(tr('หมายเหตุ','Note'),'applyNote',r.applyNote));
   html+=actionCard('gold','check',tr('3. ตรวจสอบคุณสมบัติ','3. Eligibility checks'),'<div class="action-checks">'+check(tr('ยืนยันชื่อผู้แนะนำตรงกับใบสมัครและเป็นผู้แนะนำเพียงครอบครัวเดียว','Referrer matches the application and only one family is named'),'confirmedReferrer',r.confirmedReferrer==='YES')+check(tr('นักเรียนใหม่ไม่เคยเรียนเอกตราและไม่ใช่พี่น้องร่วมบิดา/มารดาของนักเรียนปัจจุบัน','New student has not studied at Ektra and is not a sibling of a current student'),'eligibleApplicant',r.eligibleApplicant==='YES')+check(tr('ผู้แนะนำเป็นผู้ปกครองนักเรียนปัจจุบันและไม่ใช่บุคลากรในเครือสารสาสน์','Current parent and not Sarasas staff'),'eligibleReferrer',r.eligibleReferrer==='YES')+'</div>');
-  html+=actionCard('teal','logs',tr('4. การแจ้งเตือนทางอีเมล','4. Email notification'),check(tr('ส่งอีเมลยืนยันอีกครั้งหลังบันทึก (รวมถึงกรณีแก้ไขอีเมล)','Resend confirmation after saving, including an email change'),'resend'));
+  html+=actionCard('teal','logs',tr('4. การแจ้งเตือนทางอีเมล','4. Email notification'),check(tr('ส่งอีเมลยืนยันให้ผู้แนะนำอีกครั้ง (กรณีเปลี่ยนแปลงอีเมลผู้แนะนำใหม่)','Resend confirmation to the referrer (if the referrer\'s email address has changed)'),'resend'));
  }
  if(menu==='status'){
-  html+=actionCard('','status',tr('1. สถานะการมอบตัว','1. Enrolment status'),'<div class="grid2">'+select(tr('สถานะการมอบตัว','Enrolment status'),'enrol',opt('enrol'),r.enrol)+field(tr('วันที่มอบตัว','Enrolment date'),'enrolDate',r.enrolDate,'date')+'</div>'+area(tr('หมายเหตุการมอบตัว','Enrolment note'),'enrolNote',r.enrolNote));
-  html+=actionCard('teal','status',tr('2. สถานะการเข้าเรียน','2. Attendance status'),'<div class="grid2">'+select(tr('สถานะการเข้าเรียน','Attendance status'),'attend',opt('attend'),r.attend)+field(tr('วันที่สถานะเข้าเรียน','Attendance date'),'attendDate',r.attendDate,'date')+'</div>'+area(tr('หมายเหตุการเข้าเรียน','Attendance note'),'attendNote',r.attendNote));
+  html+=datePolicyNote();
+  const refDate=r.applyDate||'';
+  html+='<div class="workflow-note date-reference">'+icon('status')+'<div><strong>'+esc(tr('วันที่สมัครเรียนที่บันทึกไว้: ','Recorded application date: '))+esc(refDate||tr('ไม่ได้ระบุ','Not recorded'))+'</strong><div>'+esc(tr('วันที่มอบตัวต้องไม่ก่อนวันที่สมัครเรียน และวันที่เข้าเรียนต้องไม่ก่อนวันที่มอบตัว','Enrolment must not precede application; attendance must not precede enrolment.'))+'</div></div></div>';
+  html+=actionCard('','status',tr('1. สถานะการมอบตัว','1. Enrolment status'),'<div class="grid2">'+select(tr('สถานะการมอบตัว','Enrolment status'),'enrol',opt('enrol'),r.enrol)+field(tr('วันที่มอบตัว','Enrolment date'),'enrolDate',r.enrolDate,'date',/^\d{4}-\d{2}-\d{2}$/.test(refDate)?'min="'+esc(refDate)+'"':'',tr('เลือกวันที่เดียวกับหรือหลังวันสมัครเรียน','Choose the application date or a later date'))+'</div>'+area(tr('หมายเหตุการมอบตัว','Enrolment note'),'enrolNote',r.enrolNote));
+  html+=actionCard('teal','status',tr('2. สถานะการเข้าเรียน','2. Attendance status'),'<div class="grid2">'+select(tr('สถานะการเข้าเรียน','Attendance status'),'attend',opt('attend'),r.attend)+field(tr('วันที่สถานะเข้าเรียน','Attendance date'),'attendDate',r.attendDate,'date',/^\d{4}-\d{2}-\d{2}$/.test(r.enrolDate||'')?'min="'+esc(r.enrolDate)+'"':'',tr('เลือกวันที่เดียวกับหรือหลังวันมอบตัว','Choose the enrolment date or a later date'))+'</div>'+area(tr('หมายเหตุการเข้าเรียน','Attendance note'),'attendNote',r.attendNote));
   html+=actionCard('gold','check',tr('3. การชำระค่าเทอมและสถานะเพิ่มเติม','3. Payment and additional status'),check(tr('ตรวจสอบแล้ว: ชำระค่าเทอมครบถ้วน','Verified: tuition paid in full'),'paidFull',r.paidFull==='YES')+field(tr('วันที่ชำระครบ','Full payment date'),'paidDate',r.paidDate,'date')+check(tr('นักเรียนผู้แนะนำแจ้งความประสงค์ลาออกในปีการศึกษาหน้า','Referring student intends to leave next academic year'),'withdrawNext',r.withdrawNext==='YES'));
  }
  return html+'</div>';
 }
+// Mirror the existing chronology policy in the form; the server re-checks after locking.
+function statusDateMessage(r,p){
+ if(p.enrolDate&&r.applyDate&&p.enrolDate<r.applyDate)return tr('วันที่มอบตัว ('+p.enrolDate+') ต้องไม่ก่อนวันที่สมัครเรียน ('+r.applyDate+') กรุณาตรวจสอบวันที่มอบตัว','Enrolment date ('+p.enrolDate+') must not be before application date ('+r.applyDate+').');
+ if(p.attendDate&&p.enrolDate&&p.attendDate<p.enrolDate)return tr('วันที่เข้าเรียน ('+p.attendDate+') ต้องไม่ก่อนวันที่มอบตัว ('+p.enrolDate+') กรุณาตรวจสอบวันที่เข้าเรียน','Attendance date ('+p.attendDate+') must not be before enrolment date ('+p.enrolDate+').');
+ return '';
+}
+// Only block future dates client side when the mode is explicitly known as LIVE.
+function futureStatusDateMessage(p,mode=config.testMode,asOf=today()){
+ if(mode!=='NO')return '';
+ for(const [k,[th,en]] of Object.entries(dateLabels)){
+  if(p[k]&&p[k]>asOf)return tr(th+' ('+p[k]+') ต้องไม่เกินวันนี้ ('+asOf+') ในโหมดใช้งานจริง กรุณาแก้ไขวันที่',en+' ('+p[k]+') must not be later than today ('+asOf+') in live mode.');
+ }
+ return '';
+}
+function recordDateOptions(r,kind){
+ return {didOpen:()=>{
+  const f=$('#modalForm');
+  for(const key of Object.keys(dateLabels)){
+   const el=f.elements.namedItem(key);
+   if(el&&config.testMode==='NO')el.max=today();
+  }
+  if(kind==='status'){
+   const enrol=f.elements.namedItem('enrolDate'),attend=f.elements.namedItem('attendDate');
+   const sync=()=>{if(enrol.value)attend.min=enrol.value;else attend.removeAttribute('min');};
+   enrol.addEventListener('input',sync);enrol.addEventListener('change',sync);sync();
+  }
+ },preConfirm:()=>{
+  const f=$('#modalForm'),p=data(f),msg=(kind==='status'?statusDateMessage(r,p):'')||futureStatusDateMessage(p);
+  if(msg){Dialog.showValidationMessage(msg);return false;}
+  if(!f.reportValidity()){Dialog.showValidationMessage(tr('กรุณาตรวจสอบข้อมูล','Please check the fields'));return false;}
+  return p;
+ }};
+}
+function statusDateOptions(r){return recordDateOptions(r,'status');}
 async function editRecord(r){
- const html=details(r,true)+editFields(r,menu);
- const ans=await modalForm(L(menu),html,{}, {width:880,customClass:{popup:'action-shell'},focusConfirm:false});
+ const html=details(r)+editFields(r,menu);
+ const ans=await modalForm(L(menu),html,{}, {width:880,customClass:{popup:'action-shell'},focusConfirm:false,...(['status','admission'].includes(menu)?recordDateOptions(r,menu):{})});
  if(!ans.isConfirmed)return;
  const done=await run(()=>call('update',{...ans.value,menu,id:r.id,version:r.version}));
  if(done){if(menu==='admission'&&ans.value.resend){const sent=await run(()=>call('resendConfirmation',{id:r.id}));if(!sent)await Dialog.fire({icon:'warning',text:tr('บันทึกแล้ว แต่อีเมลไม่สำเร็จ','Saved; mail failed')});}await success(tr('บันทึกข้อมูลแล้ว','Record updated'));await loadRecords();}
@@ -470,7 +515,7 @@ async function issue(r){
  const exception=/^(year\s*12|y\.?\s*12|ม\.?\s*6)$/i.test(r.grade.trim())||r.withdrawNext==='YES';
  const methods=exception?[{key:'เงินสด',th:'เงินสด (หักค่าเทอมค้างก่อน)',en:'Cash (arrears deducted first)'},{key:'หักค่าเทอมค้าง',th:'หักค่าเทอมค้าง',en:'Deduct outstanding tuition'}]:[{key:'ส่วนลดค่าเทอม',th:'ส่วนลดค่าเทอม',en:'Tuition discount'}];
  const voucherFields='<div class="record-editor">'+actionCard('gold','voucher',tr('1. รายละเอียดสิทธิประโยชน์','1. Benefit details'),'<div class="amount-box"><div class="label">'+esc(tr('มูลค่า','Amount'))+'</div><strong>'+esc(Number(config.amount).toLocaleString()+' THB')+'</strong></div>'+select(tr('วิธีรับสิทธิ์','Benefit method'),'method',methods,exception?'':'ส่วนลดค่าเทอม')+area(tr('หมายเหตุการเงิน','Finance note'),'note'))+actionCard('teal','check',tr('2. ยืนยันการออก Voucher','2. Confirm issuance'),check(tr('ตรวจสอบสิทธิ์ครบถ้วนแล้ว ยืนยันการสร้าง PDF และส่งอีเมลจริง','Finance verified eligibility; confirm generation and actual email delivery'),'confirm'))+'</div>';
- const a=await modalForm(tr('ออกสิทธิประโยชน์','Issue benefit'),details(r,true)+voucherFields,{}, {width:880,customClass:{popup:'action-shell'},focusConfirm:false,confirmButtonText:tr('สร้างและส่งอีเมล','Generate & send')});
+ const a=await modalForm(tr('ออกสิทธิประโยชน์','Issue benefit'),details(r)+voucherFields,{}, {width:880,customClass:{popup:'action-shell'},focusConfirm:false,confirmButtonText:tr('สร้างและส่งอีเมล','Generate & send')});
  if(a.isConfirmed){const r2=await run(()=>call('issueVoucher',{...a.value,id:r.id,version:r.version}));if(r2){await Dialog.fire({icon:r2.status==='SENT'?'success':'warning',title:mailLabel(r2.status),text:r2.id});await loadRecords();}}
 }
 async function renderUsers(){
