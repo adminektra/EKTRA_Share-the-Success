@@ -1,7 +1,7 @@
 /* Public parent only; no staff RPC or PII in URLs. */
 (() => {
 'use strict';
-const VERSION='1.7', allowed=new Set(['ping','parentBoot','parentVerify','parentCreate']);
+const VERSION='1.8', allowed=new Set(['ping','parentBoot','parentVerify','parentCreate']);
 const originPattern=/^https:\/\/(?:script\.google\.com|script\.googleusercontent\.com|[a-z0-9-]+-script\.googleusercontent\.com)$/;
 let url,channel=null,preparing=null,frame=null,sender=null,senderOrigin='',nonce='',bridgePromise=null,bridgeResolve=null,bridgeReject=null,bridgeTimer=null,serial=0;
 const requests=new Map();
